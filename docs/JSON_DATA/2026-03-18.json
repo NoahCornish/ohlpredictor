@@ -15,7 +15,7 @@
         "winner": "London Knights",
         "odds": {
             "Guelph Storm": "+228",
-            "London Knights": "-297"
+            "London Knights": "-296"
         },
         "game_time": "6:37 pm"
     },
@@ -44,7 +44,7 @@
         "away_team": "Barrie Colts",
         "winner": "Kingston Frontenacs",
         "odds": {
-            "Kingston Frontenacs": "-161",
+            "Kingston Frontenacs": "-162",
             "Barrie Colts": "+130"
         },
         "game_time": "7:05 pm"
@@ -64,8 +64,8 @@
         "away_team": "Erie Otters",
         "winner": "Erie Otters",
         "odds": {
-            "Sarnia Sting": "+165",
-            "Erie Otters": "-208"
+            "Sarnia Sting": "+166",
+            "Erie Otters": "-209"
         },
         "game_time": "7:05 pm"
     }

@@ -4,7 +4,7 @@
         "away_team": "Ottawa 67's",
         "winner": "Brampton Steelheads",
         "odds": {
-            "Brampton Steelheads": "-306",
+            "Brampton Steelheads": "-307",
             "Ottawa 67's": "+235"
         },
         "game_time": "7:00 pm"
@@ -24,7 +24,7 @@
         "away_team": "Soo Greyhounds",
         "winner": "Soo Greyhounds",
         "odds": {
-            "Flint Firebirds": "-109",
+            "Flint Firebirds": "-108",
             "Soo Greyhounds": "-114"
         },
         "game_time": "7:00 pm"
@@ -34,7 +34,7 @@
         "away_team": "Owen Sound Attack",
         "winner": "Kitchener Rangers",
         "odds": {
-            "Kitchener Rangers": "-214",
+            "Kitchener Rangers": "-215",
             "Owen Sound Attack": "+170"
         },
         "game_time": "7:00 pm"
@@ -44,7 +44,7 @@
         "away_team": "Guelph Storm",
         "winner": "London Knights",
         "odds": {
-            "London Knights": "-297",
+            "London Knights": "-296",
             "Guelph Storm": "+228"
         },
         "game_time": "7:00 pm"
@@ -55,7 +55,7 @@
         "winner": "Windsor Spitfires",
         "odds": {
             "Sarnia Sting": "+263",
-            "Windsor Spitfires": "-348"
+            "Windsor Spitfires": "-349"
         },
         "game_time": "7:05 pm"
     },
