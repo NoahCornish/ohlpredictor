@@ -4,8 +4,8 @@
         "away_team": "North Bay Battalion",
         "winner": "Brampton Steelheads",
         "odds": {
-            "Brampton Steelheads": "-320",
-            "North Bay Battalion": "+244"
+            "Brampton Steelheads": "-319",
+            "North Bay Battalion": "+243"
         },
         "game_time": "2:00 pm"
     },
@@ -14,8 +14,8 @@
         "away_team": "Owen Sound Attack",
         "winner": "London Knights",
         "odds": {
-            "London Knights": "-319",
-            "Owen Sound Attack": "+243"
+            "London Knights": "-318",
+            "Owen Sound Attack": "+242"
         },
         "game_time": "2:00 pm"
     },
@@ -35,7 +35,7 @@
         "winner": "Oshawa Generals",
         "odds": {
             "Oshawa Generals": "-151",
-            "Flint Firebirds": "+121"
+            "Flint Firebirds": "+122"
         },
         "game_time": "2:05 pm"
     },
@@ -64,7 +64,7 @@
         "away_team": "Niagara IceDogs",
         "winner": "Sudbury Wolves",
         "odds": {
-            "Sudbury Wolves": "-120",
+            "Sudbury Wolves": "-119",
             "Niagara IceDogs": "-103"
         },
         "game_time": "2:05 pm"

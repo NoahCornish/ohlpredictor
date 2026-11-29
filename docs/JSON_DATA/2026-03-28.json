@@ -4,8 +4,8 @@
         "away_team": "Owen Sound Attack",
         "winner": "Flint Firebirds",
         "odds": {
-            "Flint Firebirds": "-154",
-            "Owen Sound Attack": "+124"
+            "Flint Firebirds": "-153",
+            "Owen Sound Attack": "+123"
         },
         "game_time": "7:00 pm"
     },
@@ -14,7 +14,7 @@
         "away_team": "Guelph Storm",
         "winner": "Windsor Spitfires",
         "odds": {
-            "Windsor Spitfires": "-274",
+            "Windsor Spitfires": "-273",
             "Guelph Storm": "+212"
         },
         "game_time": "7:05 pm"
@@ -25,7 +25,7 @@
         "winner": "Barrie Colts",
         "odds": {
             "Barrie Colts": "-138",
-            "Niagara IceDogs": "+112"
+            "Niagara IceDogs": "+111"
         },
         "game_time": "7:30 pm"
     }
