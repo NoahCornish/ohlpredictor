@@ -125,7 +125,7 @@
         "home_score": 4,
         "away_score": 5,
         "odds": {
-            "Flint Firebirds": "+148",
+            "Flint Firebirds": "+149",
             "Saginaw Spirit": "-186"
         }
     },
@@ -152,7 +152,7 @@
         "away_score": 3,
         "odds": {
             "Barrie Colts": "+130",
-            "Kingston Frontenacs": "-162"
+            "Kingston Frontenacs": "-161"
         }
     },
     {
@@ -203,7 +203,7 @@
         "home_score": 6,
         "away_score": 4,
         "odds": {
-            "Windsor Spitfires": "-349",
+            "Windsor Spitfires": "-348",
             "Sarnia Sting": "+263"
         }
     },
@@ -269,7 +269,7 @@
         "away_score": 11,
         "odds": {
             "Sarnia Sting": "+236",
-            "Saginaw Spirit": "-308"
+            "Saginaw Spirit": "-307"
         }
     },
     {
@@ -308,7 +308,7 @@
         "away_score": 2,
         "odds": {
             "Ottawa 67's": "+189",
-            "Kitchener Rangers": "-241"
+            "Kitchener Rangers": "-240"
         }
     },
     {
@@ -450,8 +450,8 @@
         "home_score": 6,
         "away_score": 5,
         "odds": {
-            "Sarnia Sting": "+148",
-            "Soo Greyhounds": "-185"
+            "Sarnia Sting": "+147",
+            "Soo Greyhounds": "-184"
         }
     },
     {
@@ -489,8 +489,8 @@
         "home_score": 5,
         "away_score": 8,
         "odds": {
-            "Ottawa 67's": "+174",
-            "Barrie Colts": "-220"
+            "Ottawa 67's": "+173",
+            "Barrie Colts": "-219"
         }
     },
     {
@@ -580,8 +580,8 @@
         "home_score": 3,
         "away_score": 4,
         "odds": {
-            "Erie Otters": "+106",
-            "Oshawa Generals": "-131"
+            "Erie Otters": "+105",
+            "Oshawa Generals": "-130"
         }
     },
     {
@@ -619,8 +619,8 @@
         "home_score": 7,
         "away_score": 1,
         "odds": {
-            "Ottawa 67's": "+141",
-            "Niagara IceDogs": "-176"
+            "Ottawa 67's": "+140",
+            "Niagara IceDogs": "-175"
         }
     },
     {
@@ -645,8 +645,8 @@
         "home_score": 6,
         "away_score": 3,
         "odds": {
-            "Soo Greyhounds": "-185",
-            "Sarnia Sting": "+148"
+            "Soo Greyhounds": "-184",
+            "Sarnia Sting": "+147"
         }
     },
     {
@@ -697,7 +697,7 @@
         "home_score": 4,
         "away_score": 7,
         "odds": {
-            "Saginaw Spirit": "-308",
+            "Saginaw Spirit": "-307",
             "Sarnia Sting": "+236"
         }
     },
@@ -736,8 +736,8 @@
         "home_score": 4,
         "away_score": 2,
         "odds": {
-            "London Knights": "-205",
-            "Sudbury Wolves": "+163"
+            "London Knights": "-204",
+            "Sudbury Wolves": "+162"
         }
     },
     {
@@ -827,7 +827,7 @@
         "home_score": 5,
         "away_score": 4,
         "odds": {
-            "Niagara IceDogs": "+101",
+            "Niagara IceDogs": "+102",
             "Erie Otters": "-125"
         }
     },
@@ -853,7 +853,7 @@
         "home_score": 2,
         "away_score": 8,
         "odds": {
-            "Saginaw Spirit": "-293",
+            "Saginaw Spirit": "-292",
             "Ottawa 67's": "+225"
         }
     },
@@ -905,8 +905,8 @@
         "home_score": 1,
         "away_score": 2,
         "odds": {
-            "Sarnia Sting": "+182",
-            "Barrie Colts": "-231"
+            "Sarnia Sting": "+181",
+            "Barrie Colts": "-230"
         }
     },
     {
@@ -983,8 +983,8 @@
         "home_score": 4,
         "away_score": 3,
         "odds": {
-            "Flint Firebirds": "-172",
-            "Ottawa 67's": "+138"
+            "Flint Firebirds": "-171",
+            "Ottawa 67's": "+137"
         }
     },
     {
@@ -996,7 +996,7 @@
         "home_score": 5,
         "away_score": 2,
         "odds": {
-            "Saginaw Spirit": "-594",
+            "Saginaw Spirit": "-595",
             "Peterborough Petes": "+409"
         }
     },
@@ -1009,8 +1009,8 @@
         "home_score": 3,
         "away_score": 0,
         "odds": {
-            "Windsor Spitfires": "-164",
-            "Barrie Colts": "+132"
+            "Windsor Spitfires": "-163",
+            "Barrie Colts": "+131"
         }
     },
     {
@@ -1126,8 +1126,8 @@
         "home_score": 3,
         "away_score": 6,
         "odds": {
-            "Sarnia Sting": "+198",
-            "Kitchener Rangers": "-253"
+            "Sarnia Sting": "+197",
+            "Kitchener Rangers": "-252"
         }
     },
     {
@@ -1204,7 +1204,7 @@
         "home_score": 10,
         "away_score": 2,
         "odds": {
-            "London Knights": "-195",
+            "London Knights": "-194",
             "Erie Otters": "+155"
         }
     },
@@ -1256,8 +1256,8 @@
         "home_score": 1,
         "away_score": 2,
         "odds": {
-            "Ottawa 67's": "+235",
-            "Brampton Steelheads": "-307"
+            "Ottawa 67's": "+234",
+            "Brampton Steelheads": "-306"
         }
     },
     {
@@ -1283,7 +1283,7 @@
         "away_score": 3,
         "odds": {
             "Erie Otters": "+155",
-            "London Knights": "-195"
+            "London Knights": "-194"
         }
     },
     {
@@ -1387,7 +1387,7 @@
         "away_score": 7,
         "odds": {
             "Erie Otters": "+129",
-            "Saginaw Spirit": "-161"
+            "Saginaw Spirit": "-160"
         }
     },
     {
@@ -1438,8 +1438,8 @@
         "home_score": 2,
         "away_score": 3,
         "odds": {
-            "Barrie Colts": "-220",
-            "Ottawa 67's": "+174"
+            "Barrie Colts": "-219",
+            "Ottawa 67's": "+173"
         }
     },
     {
@@ -1503,8 +1503,8 @@
         "home_score": 1,
         "away_score": 5,
         "odds": {
-            "Brampton Steelheads": "-307",
-            "Ottawa 67's": "+235"
+            "Brampton Steelheads": "-306",
+            "Ottawa 67's": "+234"
         }
     },
     {
@@ -1516,7 +1516,7 @@
         "home_score": 3,
         "away_score": 4,
         "odds": {
-            "Erie Otters": "+143",
+            "Erie Otters": "+142",
             "Kingston Frontenacs": "-178"
         }
     },
@@ -1556,7 +1556,7 @@
         "away_score": 6,
         "odds": {
             "Sarnia Sting": "+263",
-            "Windsor Spitfires": "-349"
+            "Windsor Spitfires": "-348"
         }
     },
     {
@@ -1569,7 +1569,7 @@
         "away_score": 4,
         "odds": {
             "Sudbury Wolves": "+134",
-            "Brantford Bulldogs": "-168"
+            "Brantford Bulldogs": "-167"
         }
     },
     {
@@ -1582,7 +1582,7 @@
         "away_score": 7,
         "odds": {
             "Erie Otters": "-125",
-            "Niagara IceDogs": "+101"
+            "Niagara IceDogs": "+102"
         }
     },
     {
@@ -1595,7 +1595,7 @@
         "away_score": 5,
         "odds": {
             "Saginaw Spirit": "-186",
-            "Flint Firebirds": "+148"
+            "Flint Firebirds": "+149"
         }
     },
     {
@@ -1620,8 +1620,8 @@
         "home_score": 0,
         "away_score": 6,
         "odds": {
-            "Niagara IceDogs": "-176",
-            "Ottawa 67's": "+141"
+            "Niagara IceDogs": "-175",
+            "Ottawa 67's": "+140"
         }
     },
     {
@@ -1647,7 +1647,7 @@
         "away_score": 7,
         "odds": {
             "Sarnia Sting": "+236",
-            "Saginaw Spirit": "-308"
+            "Saginaw Spirit": "-307"
         }
     },
     {
@@ -1776,7 +1776,7 @@
         "home_score": 4,
         "away_score": 2,
         "odds": {
-            "Kingston Frontenacs": "-162",
+            "Kingston Frontenacs": "-161",
             "Barrie Colts": "+130"
         }
     },
@@ -1802,8 +1802,8 @@
         "home_score": 6,
         "away_score": 3,
         "odds": {
-            "Sarnia Sting": "+166",
-            "Erie Otters": "-209"
+            "Sarnia Sting": "+165",
+            "Erie Otters": "-208"
         }
     },
     {
@@ -1828,7 +1828,7 @@
         "home_score": 5,
         "away_score": 4,
         "odds": {
-            "Peterborough Petes": "+315",
+            "Peterborough Petes": "+316",
             "Barrie Colts": "-432"
         }
     },
@@ -1854,8 +1854,8 @@
         "home_score": 3,
         "away_score": 4,
         "odds": {
-            "Kitchener Rangers": "-253",
-            "Sarnia Sting": "+198"
+            "Kitchener Rangers": "-252",
+            "Sarnia Sting": "+197"
         }
     },
     {
@@ -1920,7 +1920,7 @@
         "away_score": 1,
         "odds": {
             "Ottawa 67's": "+248",
-            "Kingston Frontenacs": "-327"
+            "Kingston Frontenacs": "-326"
         }
     },
     {
@@ -1971,7 +1971,7 @@
         "home_score": 3,
         "away_score": 4,
         "odds": {
-            "Saginaw Spirit": "-308",
+            "Saginaw Spirit": "-307",
             "Sarnia Sting": "+236"
         }
     },
@@ -1985,7 +1985,7 @@
         "away_score": 3,
         "odds": {
             "Barrie Colts": "-138",
-            "Niagara IceDogs": "+111"
+            "Niagara IceDogs": "+112"
         }
     },
     {
@@ -1997,7 +1997,7 @@
         "home_score": 6,
         "away_score": 5,
         "odds": {
-            "Niagara IceDogs": "+101",
+            "Niagara IceDogs": "+102",
             "Erie Otters": "-125"
         }
     },
@@ -2050,7 +2050,7 @@
         "away_score": 1,
         "odds": {
             "Barrie Colts": "-138",
-            "Niagara IceDogs": "+111"
+            "Niagara IceDogs": "+112"
         }
     },
     {
@@ -2101,7 +2101,7 @@
         "home_score": 6,
         "away_score": 2,
         "odds": {
-            "Brantford Bulldogs": "-168",
+            "Brantford Bulldogs": "-167",
             "Sudbury Wolves": "+134"
         }
     },
@@ -2115,7 +2115,7 @@
         "away_score": 4,
         "odds": {
             "Ottawa 67's": "+248",
-            "Kingston Frontenacs": "-327"
+            "Kingston Frontenacs": "-326"
         }
     },
     {
@@ -2128,7 +2128,7 @@
         "away_score": 4,
         "odds": {
             "Kitchener Rangers": "+108",
-            "Saginaw Spirit": "-133"
+            "Saginaw Spirit": "-134"
         }
     },
     {
@@ -2193,7 +2193,7 @@
         "away_score": 4,
         "odds": {
             "Barrie Colts": "-138",
-            "Niagara IceDogs": "+111"
+            "Niagara IceDogs": "+112"
         }
     },
     {
@@ -2219,7 +2219,7 @@
         "away_score": 3,
         "odds": {
             "Ottawa 67's": "+248",
-            "Kingston Frontenacs": "-327"
+            "Kingston Frontenacs": "-326"
         }
     },
     {
@@ -2231,7 +2231,7 @@
         "home_score": 4,
         "away_score": 2,
         "odds": {
-            "Brantford Bulldogs": "-168",
+            "Brantford Bulldogs": "-167",
             "Sudbury Wolves": "+134"
         }
     },
@@ -2258,7 +2258,7 @@
         "away_score": 0,
         "odds": {
             "Kitchener Rangers": "+108",
-            "Saginaw Spirit": "-133"
+            "Saginaw Spirit": "-134"
         }
     },
     {
@@ -2296,7 +2296,7 @@
         "home_score": 2,
         "away_score": 5,
         "odds": {
-            "Niagara IceDogs": "+111",
+            "Niagara IceDogs": "+112",
             "Barrie Colts": "-138"
         }
     },
@@ -2323,7 +2323,7 @@
         "away_score": 6,
         "odds": {
             "Sudbury Wolves": "+134",
-            "Brantford Bulldogs": "-168"
+            "Brantford Bulldogs": "-167"
         }
     },
     {
@@ -2335,7 +2335,7 @@
         "home_score": 1,
         "away_score": 4,
         "odds": {
-            "Kingston Frontenacs": "-327",
+            "Kingston Frontenacs": "-326",
             "Ottawa 67's": "+248"
         }
     },
@@ -2348,7 +2348,7 @@
         "home_score": 3,
         "away_score": 4,
         "odds": {
-            "Saginaw Spirit": "-133",
+            "Saginaw Spirit": "-134",
             "Kitchener Rangers": "+108"
         }
     },
@@ -2400,7 +2400,7 @@
         "home_score": 6,
         "away_score": 9,
         "odds": {
-            "Niagara IceDogs": "+111",
+            "Niagara IceDogs": "+112",
             "Barrie Colts": "-138"
         }
     },
@@ -2414,7 +2414,7 @@
         "away_score": 2,
         "odds": {
             "Sudbury Wolves": "+134",
-            "Brantford Bulldogs": "-168"
+            "Brantford Bulldogs": "-167"
         }
     },
     {
@@ -2426,7 +2426,7 @@
         "home_score": 2,
         "away_score": 3,
         "odds": {
-            "Kingston Frontenacs": "-327",
+            "Kingston Frontenacs": "-326",
             "Ottawa 67's": "+248"
         }
     },
@@ -2452,7 +2452,7 @@
         "home_score": 1,
         "away_score": 5,
         "odds": {
-            "Saginaw Spirit": "-133",
+            "Saginaw Spirit": "-134",
             "Kitchener Rangers": "+108"
         }
     },
@@ -2505,7 +2505,7 @@
         "away_score": 0,
         "odds": {
             "Barrie Colts": "-138",
-            "Niagara IceDogs": "+111"
+            "Niagara IceDogs": "+112"
         }
     },
     {
@@ -2530,8 +2530,8 @@
         "home_score": 4,
         "away_score": 2,
         "odds": {
-            "Barrie Colts": "-220",
-            "Ottawa 67's": "+174"
+            "Barrie Colts": "-219",
+            "Ottawa 67's": "+173"
         }
     },
     {
@@ -2582,8 +2582,8 @@
         "home_score": 5,
         "away_score": 3,
         "odds": {
-            "Barrie Colts": "-220",
-            "Ottawa 67's": "+174"
+            "Barrie Colts": "-219",
+            "Ottawa 67's": "+173"
         }
     },
     {
@@ -2634,8 +2634,8 @@
         "home_score": 5,
         "away_score": 2,
         "odds": {
-            "Ottawa 67's": "+174",
-            "Barrie Colts": "-220"
+            "Ottawa 67's": "+173",
+            "Barrie Colts": "-219"
         }
     },
     {
@@ -2686,8 +2686,8 @@
         "home_score": 2,
         "away_score": 3,
         "odds": {
-            "Ottawa 67's": "+174",
-            "Barrie Colts": "-220"
+            "Ottawa 67's": "+173",
+            "Barrie Colts": "-219"
         }
     },
     {
@@ -2738,8 +2738,8 @@
         "home_score": 4,
         "away_score": 1,
         "odds": {
-            "Barrie Colts": "-220",
-            "Ottawa 67's": "+174"
+            "Barrie Colts": "-219",
+            "Ottawa 67's": "+173"
         }
     },
     {
