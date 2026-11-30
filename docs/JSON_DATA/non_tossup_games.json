@@ -1,18 +1,5 @@
 [
     {
-        "date": "2026-02-09",
-        "home_team": "Niagara IceDogs",
-        "away_team": "Guelph Storm",
-        "predicted_winner": "Niagara IceDogs",
-        "actual_winner": "Guelph Storm",
-        "home_score": 3,
-        "away_score": 6,
-        "odds": {
-            "Niagara IceDogs": "-146",
-            "Guelph Storm": "+118"
-        }
-    },
-    {
         "date": "2026-02-10",
         "home_team": "Kitchener Rangers",
         "away_team": "London Knights",
@@ -230,7 +217,7 @@
         "away_score": 5,
         "odds": {
             "Guelph Storm": "+116",
-            "Flint Firebirds": "-143"
+            "Flint Firebirds": "-144"
         }
     },
     {
@@ -256,7 +243,7 @@
         "away_score": 2,
         "odds": {
             "Brantford Bulldogs": "-240",
-            "Guelph Storm": "+188"
+            "Guelph Storm": "+189"
         }
     },
     {
@@ -555,7 +542,7 @@
         "away_score": 1,
         "odds": {
             "Ottawa 67's": "+141",
-            "Niagara IceDogs": "-175"
+            "Niagara IceDogs": "-176"
         }
     },
     {
@@ -646,7 +633,7 @@
         "away_score": 1,
         "odds": {
             "Soo Greyhounds": "-147",
-            "Guelph Storm": "+118"
+            "Guelph Storm": "+119"
         }
     },
     {
@@ -710,7 +697,7 @@
         "home_score": 5,
         "away_score": 8,
         "odds": {
-            "Saginaw Spirit": "-242",
+            "Saginaw Spirit": "-243",
             "Guelph Storm": "+190"
         }
     },
@@ -867,7 +854,7 @@
         "away_score": 3,
         "odds": {
             "Guelph Storm": "+118",
-            "Niagara IceDogs": "-146"
+            "Niagara IceDogs": "-147"
         }
     },
     {
@@ -1022,7 +1009,7 @@
         "home_score": 4,
         "away_score": 1,
         "odds": {
-            "Oshawa Generals": "-195",
+            "Oshawa Generals": "-196",
             "Guelph Storm": "+156"
         }
     },
@@ -1153,7 +1140,7 @@
         "away_score": 4,
         "odds": {
             "Niagara IceDogs": "-339",
-            "Peterborough Petes": "+256"
+            "Peterborough Petes": "+257"
         }
     },
     {
@@ -1204,7 +1191,7 @@
         "home_score": 0,
         "away_score": 2,
         "odds": {
-            "Guelph Storm": "+118",
+            "Guelph Storm": "+119",
             "Soo Greyhounds": "-147"
         }
     },
@@ -1555,7 +1542,7 @@
         "home_score": 0,
         "away_score": 6,
         "odds": {
-            "Niagara IceDogs": "-175",
+            "Niagara IceDogs": "-176",
             "Ottawa 67's": "+141"
         }
     },
@@ -2023,7 +2010,7 @@
         "home_score": 4,
         "away_score": 0,
         "odds": {
-            "Windsor Spitfires": "-273",
+            "Windsor Spitfires": "-274",
             "Guelph Storm": "+212"
         }
     },
@@ -2114,7 +2101,7 @@
         "home_score": 4,
         "away_score": 1,
         "odds": {
-            "Windsor Spitfires": "-273",
+            "Windsor Spitfires": "-274",
             "Guelph Storm": "+212"
         }
     },
@@ -2219,7 +2206,7 @@
         "away_score": 2,
         "odds": {
             "Guelph Storm": "+212",
-            "Windsor Spitfires": "-273"
+            "Windsor Spitfires": "-274"
         }
     },
     {
@@ -2401,7 +2388,7 @@
         "away_score": 11,
         "odds": {
             "Guelph Storm": "+212",
-            "Windsor Spitfires": "-273"
+            "Windsor Spitfires": "-274"
         }
     },
     {
