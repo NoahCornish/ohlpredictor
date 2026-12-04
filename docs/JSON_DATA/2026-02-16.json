@@ -34,8 +34,8 @@
         "away_team": "Flint Firebirds",
         "winner": "Oshawa Generals",
         "odds": {
-            "Oshawa Generals": "-151",
-            "Flint Firebirds": "+122"
+            "Oshawa Generals": "-150",
+            "Flint Firebirds": "+121"
         },
         "game_time": "2:05 pm"
     },
@@ -84,7 +84,7 @@
         "away_team": "Erie Otters",
         "winner": "Erie Otters",
         "odds": {
-            "Guelph Storm": "+133",
+            "Guelph Storm": "+134",
             "Erie Otters": "-166"
         },
         "game_time": "2:07 pm"
@@ -94,8 +94,8 @@
         "away_team": "Barrie Colts",
         "winner": "Barrie Colts",
         "odds": {
-            "Ottawa 67's": "+173",
-            "Barrie Colts": "-219"
+            "Ottawa 67's": "+174",
+            "Barrie Colts": "-220"
         },
         "game_time": "3:00 pm"
     }
