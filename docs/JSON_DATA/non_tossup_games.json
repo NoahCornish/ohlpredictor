@@ -1,18 +1,5 @@
 [
     {
-        "date": "2026-02-10",
-        "home_team": "Kitchener Rangers",
-        "away_team": "London Knights",
-        "predicted_winner": "London Knights",
-        "actual_winner": "Kitchener Rangers",
-        "home_score": 5,
-        "away_score": 2,
-        "odds": {
-            "Kitchener Rangers": "+130",
-            "London Knights": "-161"
-        }
-    },
-    {
         "date": "2026-02-11",
         "home_team": "London Knights",
         "away_team": "Guelph Storm",
@@ -230,7 +217,7 @@
         "away_score": 2,
         "odds": {
             "Ottawa 67's": "+189",
-            "Kitchener Rangers": "-241"
+            "Kitchener Rangers": "-240"
         }
     },
     {
@@ -815,7 +802,7 @@
         "away_score": 2,
         "odds": {
             "Kitchener Rangers": "+113",
-            "Brampton Steelheads": "-139"
+            "Brampton Steelheads": "-140"
         }
     },
     {
@@ -1452,7 +1439,7 @@
         "away_score": 2,
         "odds": {
             "Kitchener Rangers": "-214",
-            "Owen Sound Attack": "+170"
+            "Owen Sound Attack": "+169"
         }
     },
     {
@@ -1880,7 +1867,7 @@
         "home_score": 8,
         "away_score": 7,
         "odds": {
-            "Owen Sound Attack": "+170",
+            "Owen Sound Attack": "+169",
             "Kitchener Rangers": "-214"
         }
     },
