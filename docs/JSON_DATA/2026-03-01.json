@@ -24,7 +24,7 @@
         "away_team": "Ottawa 67's",
         "winner": "Ottawa 67's",
         "odds": {
-            "Sarnia Sting": "-107",
+            "Sarnia Sting": "-106",
             "Ottawa 67's": "-116"
         },
         "game_time": "2:05 pm"
@@ -44,7 +44,7 @@
         "away_team": "Owen Sound Attack",
         "winner": "Erie Otters",
         "odds": {
-            "Erie Otters": "-178",
+            "Erie Otters": "-177",
             "Owen Sound Attack": "+142"
         },
         "game_time": "4:00 pm"
@@ -55,7 +55,7 @@
         "winner": "Flint Firebirds",
         "odds": {
             "Flint Firebirds": "-330",
-            "Peterborough Petes": "+250"
+            "Peterborough Petes": "+251"
         },
         "game_time": "4:00 pm"
     },
@@ -64,7 +64,7 @@
         "away_team": "Guelph Storm",
         "winner": "Oshawa Generals",
         "odds": {
-            "Oshawa Generals": "-195",
+            "Oshawa Generals": "-196",
             "Guelph Storm": "+156"
         },
         "game_time": "6:05 pm"

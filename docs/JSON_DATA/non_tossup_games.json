@@ -1,57 +1,5 @@
 [
     {
-        "date": "2026-02-11",
-        "home_team": "London Knights",
-        "away_team": "Guelph Storm",
-        "predicted_winner": "London Knights",
-        "actual_winner": "Guelph Storm",
-        "home_score": 2,
-        "away_score": 4,
-        "odds": {
-            "London Knights": "-296",
-            "Guelph Storm": "+228"
-        }
-    },
-    {
-        "date": "2026-02-11",
-        "home_team": "Erie Otters",
-        "away_team": "Owen Sound Attack",
-        "predicted_winner": "Erie Otters",
-        "actual_winner": "Erie Otters",
-        "home_score": 8,
-        "away_score": 3,
-        "odds": {
-            "Erie Otters": "-178",
-            "Owen Sound Attack": "+142"
-        }
-    },
-    {
-        "date": "2026-02-11",
-        "home_team": "Flint Firebirds",
-        "away_team": "Saginaw Spirit",
-        "predicted_winner": "Saginaw Spirit",
-        "actual_winner": "Saginaw Spirit",
-        "home_score": 4,
-        "away_score": 5,
-        "odds": {
-            "Flint Firebirds": "+148",
-            "Saginaw Spirit": "-186"
-        }
-    },
-    {
-        "date": "2026-02-11",
-        "home_team": "Ottawa 67's",
-        "away_team": "Oshawa Generals",
-        "predicted_winner": "Oshawa Generals",
-        "actual_winner": "Ottawa 67's",
-        "home_score": 6,
-        "away_score": 0,
-        "odds": {
-            "Ottawa 67's": "+185",
-            "Oshawa Generals": "-235"
-        }
-    },
-    {
         "date": "2026-02-12",
         "home_team": "Barrie Colts",
         "away_team": "Kingston Frontenacs",
@@ -178,7 +126,7 @@
         "away_score": 11,
         "odds": {
             "Sarnia Sting": "+235",
-            "Saginaw Spirit": "-307"
+            "Saginaw Spirit": "-306"
         }
     },
     {
@@ -204,7 +152,7 @@
         "away_score": 5,
         "odds": {
             "Guelph Storm": "+116",
-            "Flint Firebirds": "-143"
+            "Flint Firebirds": "-144"
         }
     },
     {
@@ -230,7 +178,7 @@
         "away_score": 2,
         "odds": {
             "Brantford Bulldogs": "-240",
-            "Guelph Storm": "+188"
+            "Guelph Storm": "+189"
         }
     },
     {
@@ -269,7 +217,7 @@
         "away_score": 4,
         "odds": {
             "Saginaw Spirit": "+101",
-            "Windsor Spitfires": "-124"
+            "Windsor Spitfires": "-125"
         }
     },
     {
@@ -333,7 +281,7 @@
         "home_score": 0,
         "away_score": 5,
         "odds": {
-            "Oshawa Generals": "-150",
+            "Oshawa Generals": "-151",
             "Flint Firebirds": "+121"
         }
     },
@@ -372,7 +320,7 @@
         "home_score": 7,
         "away_score": 1,
         "odds": {
-            "Windsor Spitfires": "-124",
+            "Windsor Spitfires": "-125",
             "Saginaw Spirit": "+101"
         }
     },
@@ -425,7 +373,7 @@
         "away_score": 3,
         "odds": {
             "Sarnia Sting": "+112",
-            "Guelph Storm": "-139"
+            "Guelph Storm": "-138"
         }
     },
     {
@@ -463,7 +411,7 @@
         "home_score": 2,
         "away_score": 1,
         "odds": {
-            "Saginaw Spirit": "-169",
+            "Saginaw Spirit": "-168",
             "Sudbury Wolves": "+135"
         }
     },
@@ -489,8 +437,8 @@
         "home_score": 3,
         "away_score": 4,
         "odds": {
-            "Erie Otters": "+105",
-            "Oshawa Generals": "-130"
+            "Erie Otters": "+106",
+            "Oshawa Generals": "-131"
         }
     },
     {
@@ -529,7 +477,7 @@
         "away_score": 1,
         "odds": {
             "Ottawa 67's": "+141",
-            "Niagara IceDogs": "-176"
+            "Niagara IceDogs": "-175"
         }
     },
     {
@@ -606,7 +554,7 @@
         "home_score": 4,
         "away_score": 7,
         "odds": {
-            "Saginaw Spirit": "-307",
+            "Saginaw Spirit": "-306",
             "Sarnia Sting": "+235"
         }
     },
@@ -620,7 +568,7 @@
         "away_score": 1,
         "odds": {
             "Soo Greyhounds": "-147",
-            "Guelph Storm": "+118"
+            "Guelph Storm": "+119"
         }
     },
     {
@@ -646,7 +594,7 @@
         "away_score": 2,
         "odds": {
             "London Knights": "-205",
-            "Sudbury Wolves": "+163"
+            "Sudbury Wolves": "+162"
         }
     },
     {
@@ -672,7 +620,7 @@
         "away_score": 2,
         "odds": {
             "Windsor Spitfires": "-209",
-            "Flint Firebirds": "+166"
+            "Flint Firebirds": "+165"
         }
     },
     {
@@ -724,7 +672,7 @@
         "away_score": 3,
         "odds": {
             "Owen Sound Attack": "+166",
-            "Oshawa Generals": "-209"
+            "Oshawa Generals": "-210"
         }
     },
     {
@@ -737,7 +685,7 @@
         "away_score": 4,
         "odds": {
             "Niagara IceDogs": "+102",
-            "Erie Otters": "-126"
+            "Erie Otters": "-125"
         }
     },
     {
@@ -762,7 +710,7 @@
         "home_score": 2,
         "away_score": 8,
         "odds": {
-            "Saginaw Spirit": "-293",
+            "Saginaw Spirit": "-292",
             "Ottawa 67's": "+225"
         }
     },
@@ -827,8 +775,8 @@
         "home_score": 3,
         "away_score": 6,
         "odds": {
-            "Sudbury Wolves": "-196",
-            "North Bay Battalion": "+156"
+            "Sudbury Wolves": "-197",
+            "North Bay Battalion": "+157"
         }
     },
     {
@@ -841,7 +789,7 @@
         "away_score": 3,
         "odds": {
             "Guelph Storm": "+118",
-            "Niagara IceDogs": "-146"
+            "Niagara IceDogs": "-147"
         }
     },
     {
@@ -879,7 +827,7 @@
         "home_score": 4,
         "away_score": 5,
         "odds": {
-            "Erie Otters": "-178",
+            "Erie Otters": "-177",
             "Owen Sound Attack": "+142"
         }
     },
@@ -905,7 +853,7 @@
         "home_score": 5,
         "away_score": 2,
         "odds": {
-            "Saginaw Spirit": "-592",
+            "Saginaw Spirit": "-591",
             "Peterborough Petes": "+407"
         }
     },
@@ -970,7 +918,7 @@
         "home_score": 1,
         "away_score": 5,
         "odds": {
-            "Erie Otters": "-178",
+            "Erie Otters": "-177",
             "Owen Sound Attack": "+142"
         }
     },
@@ -984,7 +932,7 @@
         "away_score": 4,
         "odds": {
             "Flint Firebirds": "-330",
-            "Peterborough Petes": "+250"
+            "Peterborough Petes": "+251"
         }
     },
     {
@@ -996,7 +944,7 @@
         "home_score": 4,
         "away_score": 1,
         "odds": {
-            "Oshawa Generals": "-195",
+            "Oshawa Generals": "-196",
             "Guelph Storm": "+156"
         }
     },
@@ -1075,7 +1023,7 @@
         "away_score": 4,
         "odds": {
             "North Bay Battalion": "+192",
-            "Oshawa Generals": "-244"
+            "Oshawa Generals": "-245"
         }
     },
     {
@@ -1113,7 +1061,7 @@
         "home_score": 10,
         "away_score": 2,
         "odds": {
-            "London Knights": "-194",
+            "London Knights": "-195",
             "Erie Otters": "+155"
         }
     },
@@ -1178,7 +1126,7 @@
         "home_score": 0,
         "away_score": 2,
         "odds": {
-            "Guelph Storm": "+118",
+            "Guelph Storm": "+119",
             "Soo Greyhounds": "-147"
         }
     },
@@ -1192,7 +1140,7 @@
         "away_score": 3,
         "odds": {
             "Erie Otters": "+155",
-            "London Knights": "-194"
+            "London Knights": "-195"
         }
     },
     {
@@ -1204,7 +1152,7 @@
         "home_score": 4,
         "away_score": 2,
         "odds": {
-            "Flint Firebirds": "+166",
+            "Flint Firebirds": "+165",
             "Windsor Spitfires": "-209"
         }
     },
@@ -1256,8 +1204,8 @@
         "home_score": 3,
         "away_score": 1,
         "odds": {
-            "North Bay Battalion": "+156",
-            "Sudbury Wolves": "-196"
+            "North Bay Battalion": "+157",
+            "Sudbury Wolves": "-197"
         }
     },
     {
@@ -1490,7 +1438,7 @@
         "home_score": 1,
         "away_score": 7,
         "odds": {
-            "Erie Otters": "-126",
+            "Erie Otters": "-125",
             "Niagara IceDogs": "+102"
         }
     },
@@ -1503,7 +1451,7 @@
         "home_score": 1,
         "away_score": 5,
         "odds": {
-            "Saginaw Spirit": "-186",
+            "Saginaw Spirit": "-185",
             "Flint Firebirds": "+148"
         }
     },
@@ -1529,7 +1477,7 @@
         "home_score": 0,
         "away_score": 6,
         "odds": {
-            "Niagara IceDogs": "-176",
+            "Niagara IceDogs": "-175",
             "Ottawa 67's": "+141"
         }
     },
@@ -1556,7 +1504,7 @@
         "away_score": 7,
         "odds": {
             "Sarnia Sting": "+235",
-            "Saginaw Spirit": "-307"
+            "Saginaw Spirit": "-306"
         }
     },
     {
@@ -1828,7 +1776,7 @@
         "home_score": 6,
         "away_score": 1,
         "odds": {
-            "Ottawa 67's": "+249",
+            "Ottawa 67's": "+248",
             "Kingston Frontenacs": "-327"
         }
     },
@@ -1855,7 +1803,7 @@
         "away_score": 4,
         "odds": {
             "Flint Firebirds": "+178",
-            "London Knights": "-226"
+            "London Knights": "-225"
         }
     },
     {
@@ -1880,7 +1828,7 @@
         "home_score": 3,
         "away_score": 4,
         "odds": {
-            "Saginaw Spirit": "-307",
+            "Saginaw Spirit": "-306",
             "Sarnia Sting": "+235"
         }
     },
@@ -1907,7 +1855,7 @@
         "away_score": 5,
         "odds": {
             "Niagara IceDogs": "+102",
-            "Erie Otters": "-126"
+            "Erie Otters": "-125"
         }
     },
     {
@@ -1919,8 +1867,8 @@
         "home_score": 4,
         "away_score": 2,
         "odds": {
-            "North Bay Battalion": "+156",
-            "Sudbury Wolves": "-196"
+            "North Bay Battalion": "+157",
+            "Sudbury Wolves": "-197"
         }
     },
     {
@@ -1997,7 +1945,7 @@
         "home_score": 4,
         "away_score": 0,
         "odds": {
-            "Windsor Spitfires": "-273",
+            "Windsor Spitfires": "-274",
             "Guelph Storm": "+212"
         }
     },
@@ -2023,7 +1971,7 @@
         "home_score": 7,
         "away_score": 4,
         "odds": {
-            "Ottawa 67's": "+249",
+            "Ottawa 67's": "+248",
             "Kingston Frontenacs": "-327"
         }
     },
@@ -2088,7 +2036,7 @@
         "home_score": 4,
         "away_score": 1,
         "odds": {
-            "Windsor Spitfires": "-273",
+            "Windsor Spitfires": "-274",
             "Guelph Storm": "+212"
         }
     },
@@ -2127,7 +2075,7 @@
         "home_score": 4,
         "away_score": 3,
         "odds": {
-            "Ottawa 67's": "+249",
+            "Ottawa 67's": "+248",
             "Kingston Frontenacs": "-327"
         }
     },
@@ -2193,7 +2141,7 @@
         "away_score": 2,
         "odds": {
             "Guelph Storm": "+212",
-            "Windsor Spitfires": "-273"
+            "Windsor Spitfires": "-274"
         }
     },
     {
@@ -2245,7 +2193,7 @@
         "away_score": 4,
         "odds": {
             "Kingston Frontenacs": "-327",
-            "Ottawa 67's": "+249"
+            "Ottawa 67's": "+248"
         }
     },
     {
@@ -2336,7 +2284,7 @@
         "away_score": 3,
         "odds": {
             "Kingston Frontenacs": "-327",
-            "Ottawa 67's": "+249"
+            "Ottawa 67's": "+248"
         }
     },
     {
@@ -2375,7 +2323,7 @@
         "away_score": 11,
         "odds": {
             "Guelph Storm": "+212",
-            "Windsor Spitfires": "-273"
+            "Windsor Spitfires": "-274"
         }
     },
     {
@@ -2479,7 +2427,7 @@
         "away_score": 2,
         "odds": {
             "Windsor Spitfires": "-209",
-            "Flint Firebirds": "+166"
+            "Flint Firebirds": "+165"
         }
     },
     {
@@ -2518,7 +2466,7 @@
         "away_score": 5,
         "odds": {
             "Windsor Spitfires": "-209",
-            "Flint Firebirds": "+166"
+            "Flint Firebirds": "+165"
         }
     },
     {
@@ -2556,7 +2504,7 @@
         "home_score": 1,
         "away_score": 2,
         "odds": {
-            "Flint Firebirds": "+166",
+            "Flint Firebirds": "+165",
             "Windsor Spitfires": "-209"
         }
     },
@@ -2608,7 +2556,7 @@
         "home_score": 3,
         "away_score": 5,
         "odds": {
-            "Flint Firebirds": "+166",
+            "Flint Firebirds": "+165",
             "Windsor Spitfires": "-209"
         }
     },
