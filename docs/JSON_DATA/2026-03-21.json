@@ -4,7 +4,7 @@
         "away_team": "Kingston Frontenacs",
         "winner": "Kingston Frontenacs",
         "odds": {
-            "Ottawa 67's": "+248",
+            "Ottawa 67's": "+249",
             "Kingston Frontenacs": "-327"
         },
         "game_time": "3:00 pm"
@@ -15,7 +15,7 @@
         "winner": "Erie Otters",
         "odds": {
             "Erie Otters": "-166",
-            "Guelph Storm": "+134"
+            "Guelph Storm": "+133"
         },
         "game_time": "7:00 pm"
     },
@@ -25,7 +25,7 @@
         "winner": "London Knights",
         "odds": {
             "Flint Firebirds": "+178",
-            "London Knights": "-225"
+            "London Knights": "-226"
         },
         "game_time": "7:00 pm"
     },
@@ -34,7 +34,7 @@
         "away_team": "Kitchener Rangers",
         "winner": "Kitchener Rangers",
         "odds": {
-            "Owen Sound Attack": "+169",
+            "Owen Sound Attack": "+170",
             "Kitchener Rangers": "-214"
         },
         "game_time": "7:00 pm"
