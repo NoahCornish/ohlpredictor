@@ -34,8 +34,8 @@
         "away_team": "Peterborough Petes",
         "winner": "Oshawa Generals",
         "odds": {
-            "Oshawa Generals": "-464",
-            "Peterborough Petes": "+335"
+            "Oshawa Generals": "-465",
+            "Peterborough Petes": "+336"
         },
         "game_time": "7:05 pm"
     },
@@ -45,7 +45,7 @@
         "winner": "Saginaw Spirit",
         "odds": {
             "Sarnia Sting": "+235",
-            "Saginaw Spirit": "-307"
+            "Saginaw Spirit": "-306"
         },
         "game_time": "7:05 pm"
     },
@@ -65,7 +65,7 @@
         "winner": "Flint Firebirds",
         "odds": {
             "Guelph Storm": "+116",
-            "Flint Firebirds": "-144"
+            "Flint Firebirds": "-143"
         },
         "game_time": "7:07 pm"
     }
