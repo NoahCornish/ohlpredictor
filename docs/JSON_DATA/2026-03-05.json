@@ -14,7 +14,7 @@
         "away_team": "Saginaw Spirit",
         "winner": "Saginaw Spirit",
         "odds": {
-            "Niagara IceDogs": "+146",
+            "Niagara IceDogs": "+145",
             "Saginaw Spirit": "-182"
         },
         "game_time": "7:00 pm"
@@ -25,7 +25,7 @@
         "winner": "Oshawa Generals",
         "odds": {
             "North Bay Battalion": "+192",
-            "Oshawa Generals": "-245"
+            "Oshawa Generals": "-244"
         },
         "game_time": "7:00 pm"
     },
@@ -34,8 +34,8 @@
         "away_team": "Ottawa 67's",
         "winner": "Ottawa 67's",
         "odds": {
-            "Peterborough Petes": "+166",
-            "Ottawa 67's": "-209"
+            "Peterborough Petes": "+165",
+            "Ottawa 67's": "-208"
         },
         "game_time": "7:05 pm"
     }
