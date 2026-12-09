@@ -4,7 +4,7 @@
         "away_team": "Peterborough Petes",
         "winner": "Brampton Steelheads",
         "odds": {
-            "Brampton Steelheads": "-625",
+            "Brampton Steelheads": "-626",
             "Peterborough Petes": "+425"
         },
         "game_time": "7:00 pm"
@@ -14,8 +14,8 @@
         "away_team": "Oshawa Generals",
         "winner": "Oshawa Generals",
         "odds": {
-            "Erie Otters": "+105",
-            "Oshawa Generals": "-130"
+            "Erie Otters": "+106",
+            "Oshawa Generals": "-131"
         },
         "game_time": "7:00 pm"
     },
@@ -64,7 +64,7 @@
         "away_team": "Sarnia Sting",
         "winner": "Soo Greyhounds",
         "odds": {
-            "Soo Greyhounds": "-184",
+            "Soo Greyhounds": "-183",
             "Sarnia Sting": "+147"
         },
         "game_time": "7:07 pm"
