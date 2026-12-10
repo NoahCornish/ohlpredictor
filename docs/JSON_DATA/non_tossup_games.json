@@ -1,18 +1,5 @@
 [
     {
-        "date": "2026-02-15",
-        "home_team": "North Bay Battalion",
-        "away_team": "Niagara IceDogs",
-        "predicted_winner": "Niagara IceDogs",
-        "actual_winner": "North Bay Battalion",
-        "home_score": 9,
-        "away_score": 1,
-        "odds": {
-            "North Bay Battalion": "+145",
-            "Niagara IceDogs": "-182"
-        }
-    },
-    {
         "date": "2026-02-16",
         "home_team": "Brampton Steelheads",
         "away_team": "North Bay Battalion",
@@ -21,7 +8,7 @@
         "home_score": 3,
         "away_score": 5,
         "odds": {
-            "Brampton Steelheads": "-319",
+            "Brampton Steelheads": "-320",
             "North Bay Battalion": "+244"
         }
     },
@@ -177,8 +164,8 @@
         "home_score": 4,
         "away_score": 5,
         "odds": {
-            "Peterborough Petes": "+160",
-            "North Bay Battalion": "-201"
+            "Peterborough Petes": "+159",
+            "North Bay Battalion": "-200"
         }
     },
     {
@@ -464,7 +451,7 @@
         "away_score": 4,
         "odds": {
             "Niagara IceDogs": "+102",
-            "Erie Otters": "-126"
+            "Erie Otters": "-125"
         }
     },
     {
@@ -554,8 +541,8 @@
         "home_score": 3,
         "away_score": 6,
         "odds": {
-            "Sudbury Wolves": "-196",
-            "North Bay Battalion": "+156"
+            "Sudbury Wolves": "-197",
+            "North Bay Battalion": "+157"
         }
     },
     {
@@ -671,7 +658,7 @@
         "home_score": 5,
         "away_score": 0,
         "odds": {
-            "North Bay Battalion": "+145",
+            "North Bay Battalion": "+146",
             "Niagara IceDogs": "-182"
         }
     },
@@ -802,7 +789,7 @@
         "away_score": 4,
         "odds": {
             "North Bay Battalion": "+192",
-            "Oshawa Generals": "-244"
+            "Oshawa Generals": "-245"
         }
     },
     {
@@ -854,7 +841,7 @@
         "away_score": 4,
         "odds": {
             "Niagara IceDogs": "-337",
-            "Peterborough Petes": "+255"
+            "Peterborough Petes": "+256"
         }
     },
     {
@@ -983,8 +970,8 @@
         "home_score": 3,
         "away_score": 1,
         "odds": {
-            "North Bay Battalion": "+156",
-            "Sudbury Wolves": "-196"
+            "North Bay Battalion": "+157",
+            "Sudbury Wolves": "-197"
         }
     },
     {
@@ -1100,8 +1087,8 @@
         "home_score": 3,
         "away_score": 2,
         "odds": {
-            "North Bay Battalion": "+231",
-            "Brantford Bulldogs": "-301"
+            "North Bay Battalion": "+232",
+            "Brantford Bulldogs": "-302"
         }
     },
     {
@@ -1217,7 +1204,7 @@
         "home_score": 1,
         "away_score": 7,
         "odds": {
-            "Erie Otters": "-126",
+            "Erie Otters": "-125",
             "Niagara IceDogs": "+102"
         }
     },
@@ -1269,8 +1256,8 @@
         "home_score": 3,
         "away_score": 4,
         "odds": {
-            "North Bay Battalion": "-201",
-            "Peterborough Petes": "+160"
+            "North Bay Battalion": "-200",
+            "Peterborough Petes": "+159"
         }
     },
     {
@@ -1452,7 +1439,7 @@
         "away_score": 0,
         "odds": {
             "North Bay Battalion": "+244",
-            "Brampton Steelheads": "-319"
+            "Brampton Steelheads": "-320"
         }
     },
     {
@@ -1477,8 +1464,8 @@
         "home_score": 6,
         "away_score": 5,
         "odds": {
-            "Brantford Bulldogs": "-301",
-            "North Bay Battalion": "+231"
+            "Brantford Bulldogs": "-302",
+            "North Bay Battalion": "+232"
         }
     },
     {
@@ -1634,7 +1621,7 @@
         "away_score": 5,
         "odds": {
             "Niagara IceDogs": "+102",
-            "Erie Otters": "-126"
+            "Erie Otters": "-125"
         }
     },
     {
@@ -1646,8 +1633,8 @@
         "home_score": 4,
         "away_score": 2,
         "odds": {
-            "North Bay Battalion": "+156",
-            "Sudbury Wolves": "-196"
+            "North Bay Battalion": "+157",
+            "Sudbury Wolves": "-197"
         }
     },
     {
@@ -1711,8 +1698,8 @@
         "home_score": 0,
         "away_score": 1,
         "odds": {
-            "Peterborough Petes": "+160",
-            "North Bay Battalion": "-201"
+            "Peterborough Petes": "+159",
+            "North Bay Battalion": "-200"
         }
     },
     {
@@ -1789,8 +1776,8 @@
         "home_score": 4,
         "away_score": 3,
         "odds": {
-            "Peterborough Petes": "+160",
-            "North Bay Battalion": "-201"
+            "Peterborough Petes": "+159",
+            "North Bay Battalion": "-200"
         }
     },
     {
@@ -1841,8 +1828,8 @@
         "home_score": 1,
         "away_score": 2,
         "odds": {
-            "North Bay Battalion": "-201",
-            "Peterborough Petes": "+160"
+            "North Bay Battalion": "-200",
+            "Peterborough Petes": "+159"
         }
     },
     {
@@ -1945,8 +1932,8 @@
         "home_score": 4,
         "away_score": 0,
         "odds": {
-            "North Bay Battalion": "-201",
-            "Peterborough Petes": "+160"
+            "North Bay Battalion": "-200",
+            "Peterborough Petes": "+159"
         }
     },
     {
@@ -2075,8 +2062,8 @@
         "home_score": 1,
         "away_score": 3,
         "odds": {
-            "Peterborough Petes": "+160",
-            "North Bay Battalion": "-201"
+            "Peterborough Petes": "+159",
+            "North Bay Battalion": "-200"
         }
     },
     {
@@ -2127,8 +2114,8 @@
         "home_score": 5,
         "away_score": 4,
         "odds": {
-            "North Bay Battalion": "-201",
-            "Peterborough Petes": "+160"
+            "North Bay Battalion": "-200",
+            "Peterborough Petes": "+159"
         }
     },
     {
@@ -2153,8 +2140,8 @@
         "home_score": 8,
         "away_score": 1,
         "odds": {
-            "Brantford Bulldogs": "-301",
-            "North Bay Battalion": "+231"
+            "Brantford Bulldogs": "-302",
+            "North Bay Battalion": "+232"
         }
     },
     {
@@ -2179,8 +2166,8 @@
         "home_score": 4,
         "away_score": 1,
         "odds": {
-            "Brantford Bulldogs": "-301",
-            "North Bay Battalion": "+231"
+            "Brantford Bulldogs": "-302",
+            "North Bay Battalion": "+232"
         }
     },
     {
@@ -2231,8 +2218,8 @@
         "home_score": 2,
         "away_score": 3,
         "odds": {
-            "North Bay Battalion": "+231",
-            "Brantford Bulldogs": "-301"
+            "North Bay Battalion": "+232",
+            "Brantford Bulldogs": "-302"
         }
     },
     {
@@ -2309,8 +2296,8 @@
         "home_score": 3,
         "away_score": 5,
         "odds": {
-            "North Bay Battalion": "+231",
-            "Brantford Bulldogs": "-301"
+            "North Bay Battalion": "+232",
+            "Brantford Bulldogs": "-302"
         }
     },
     {
