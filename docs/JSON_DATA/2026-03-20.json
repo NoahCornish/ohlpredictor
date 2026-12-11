@@ -14,7 +14,7 @@
         "away_team": "Sarnia Sting",
         "winner": "Kitchener Rangers",
         "odds": {
-            "Kitchener Rangers": "-251",
+            "Kitchener Rangers": "-252",
             "Sarnia Sting": "+197"
         },
         "game_time": "7:00 pm"
@@ -34,8 +34,8 @@
         "away_team": "Peterborough Petes",
         "winner": "Kingston Frontenacs",
         "odds": {
-            "Kingston Frontenacs": "-671",
-            "Peterborough Petes": "+448"
+            "Kingston Frontenacs": "-673",
+            "Peterborough Petes": "+450"
         },
         "game_time": "7:05 pm"
     },
@@ -55,7 +55,7 @@
         "winner": "Brampton Steelheads",
         "odds": {
             "Sudbury Wolves": "+141",
-            "Brampton Steelheads": "-176"
+            "Brampton Steelheads": "-177"
         },
         "game_time": "7:05 pm"
     },
@@ -65,7 +65,7 @@
         "winner": "Guelph Storm",
         "odds": {
             "Guelph Storm": "-118",
-            "Owen Sound Attack": "-104"
+            "Owen Sound Attack": "-105"
         },
         "game_time": "7:07 pm"
     },

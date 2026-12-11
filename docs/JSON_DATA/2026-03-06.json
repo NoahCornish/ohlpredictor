@@ -24,7 +24,7 @@
         "away_team": "Erie Otters",
         "winner": "London Knights",
         "odds": {
-            "London Knights": "-195",
+            "London Knights": "-194",
             "Erie Otters": "+155"
         },
         "game_time": "7:00 pm"
@@ -34,8 +34,8 @@
         "away_team": "Peterborough Petes",
         "winner": "Niagara IceDogs",
         "odds": {
-            "Niagara IceDogs": "-336",
-            "Peterborough Petes": "+255"
+            "Niagara IceDogs": "-338",
+            "Peterborough Petes": "+256"
         },
         "game_time": "7:00 pm"
     },
@@ -75,7 +75,7 @@
         "winner": "Guelph Storm",
         "odds": {
             "Guelph Storm": "-118",
-            "Owen Sound Attack": "-104"
+            "Owen Sound Attack": "-105"
         },
         "game_time": "7:07 pm"
     }

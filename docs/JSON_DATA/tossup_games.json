@@ -1,18 +1,5 @@
 [
     {
-        "date": "2026-02-16",
-        "home_team": "Sudbury Wolves",
-        "away_team": "Niagara IceDogs",
-        "predicted_winner": "Sudbury Wolves",
-        "actual_winner": "Sudbury Wolves",
-        "home_score": 6,
-        "away_score": 2,
-        "odds": {
-            "Sudbury Wolves": "-120",
-            "Niagara IceDogs": "-103"
-        }
-    },
-    {
         "date": "2026-02-21",
         "home_team": "Flint Firebirds",
         "away_team": "Sudbury Wolves",
@@ -100,7 +87,7 @@
         "away_score": 4,
         "odds": {
             "Flint Firebirds": "-109",
-            "Soo Greyhounds": "-113"
+            "Soo Greyhounds": "-114"
         }
     },
     {
@@ -139,7 +126,7 @@
         "away_score": 1,
         "odds": {
             "Guelph Storm": "-118",
-            "Owen Sound Attack": "-104"
+            "Owen Sound Attack": "-105"
         }
     },
     {
@@ -152,7 +139,7 @@
         "away_score": 2,
         "odds": {
             "Flint Firebirds": "-109",
-            "Soo Greyhounds": "-113"
+            "Soo Greyhounds": "-114"
         }
     },
     {
@@ -164,7 +151,7 @@
         "home_score": 4,
         "away_score": 1,
         "odds": {
-            "Owen Sound Attack": "-104",
+            "Owen Sound Attack": "-105",
             "Guelph Storm": "-118"
         }
     },
@@ -230,7 +217,7 @@
         "away_score": 3,
         "odds": {
             "Guelph Storm": "-118",
-            "Owen Sound Attack": "-104"
+            "Owen Sound Attack": "-105"
         }
     },
     {

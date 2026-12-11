@@ -5,7 +5,7 @@
         "winner": "Brampton Steelheads",
         "odds": {
             "Ottawa 67's": "+235",
-            "Brampton Steelheads": "-307"
+            "Brampton Steelheads": "-306"
         },
         "game_time": "3:00 pm"
     },
@@ -25,7 +25,7 @@
         "winner": "London Knights",
         "odds": {
             "Erie Otters": "+155",
-            "London Knights": "-195"
+            "London Knights": "-194"
         },
         "game_time": "7:00 pm"
     },
@@ -35,7 +35,7 @@
         "winner": "Windsor Spitfires",
         "odds": {
             "Flint Firebirds": "+165",
-            "Windsor Spitfires": "-208"
+            "Windsor Spitfires": "-209"
         },
         "game_time": "7:00 pm"
     },
@@ -44,8 +44,8 @@
         "away_team": "Sarnia Sting",
         "winner": "Owen Sound Attack",
         "odds": {
-            "Owen Sound Attack": "-130",
-            "Sarnia Sting": "+105"
+            "Owen Sound Attack": "-131",
+            "Sarnia Sting": "+106"
         },
         "game_time": "7:00 pm"
     },
@@ -54,7 +54,7 @@
         "away_team": "North Bay Battalion",
         "winner": "Barrie Colts",
         "odds": {
-            "Barrie Colts": "-228",
+            "Barrie Colts": "-229",
             "North Bay Battalion": "+180"
         },
         "game_time": "7:30 pm"
