@@ -4,8 +4,8 @@
         "away_team": "North Bay Battalion",
         "winner": "Brantford Bulldogs",
         "odds": {
-            "Brantford Bulldogs": "-302",
-            "North Bay Battalion": "+232"
+            "Brantford Bulldogs": "-301",
+            "North Bay Battalion": "+231"
         },
         "game_time": "7:00 pm"
     },
@@ -34,8 +34,8 @@
         "away_team": "Peterborough Petes",
         "winner": "Kingston Frontenacs",
         "odds": {
-            "Kingston Frontenacs": "-674",
-            "Peterborough Petes": "+450"
+            "Kingston Frontenacs": "-670",
+            "Peterborough Petes": "+448"
         },
         "game_time": "7:05 pm"
     },
@@ -64,7 +64,7 @@
         "away_team": "Owen Sound Attack",
         "winner": "Guelph Storm",
         "odds": {
-            "Guelph Storm": "-119",
+            "Guelph Storm": "-118",
             "Owen Sound Attack": "-104"
         },
         "game_time": "7:07 pm"

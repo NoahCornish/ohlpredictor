@@ -14,7 +14,7 @@
         "away_team": "Niagara IceDogs",
         "winner": "Niagara IceDogs",
         "odds": {
-            "North Bay Battalion": "+146",
+            "North Bay Battalion": "+145",
             "Niagara IceDogs": "-182"
         },
         "game_time": "2:00 pm"
@@ -44,7 +44,7 @@
         "away_team": "Owen Sound Attack",
         "winner": "Erie Otters",
         "odds": {
-            "Erie Otters": "-177",
+            "Erie Otters": "-176",
             "Owen Sound Attack": "+141"
         },
         "game_time": "4:00 pm"
@@ -54,8 +54,8 @@
         "away_team": "Peterborough Petes",
         "winner": "Flint Firebirds",
         "odds": {
-            "Flint Firebirds": "-332",
-            "Peterborough Petes": "+252"
+            "Flint Firebirds": "-330",
+            "Peterborough Petes": "+251"
         },
         "game_time": "4:00 pm"
     },
