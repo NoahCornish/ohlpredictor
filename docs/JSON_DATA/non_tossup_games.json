@@ -1,31 +1,5 @@
 [
     {
-        "date": "2026-02-18",
-        "home_team": "Brantford Bulldogs",
-        "away_team": "Oshawa Generals",
-        "predicted_winner": "Brantford Bulldogs",
-        "actual_winner": "Brantford Bulldogs",
-        "home_score": 4,
-        "away_score": 2,
-        "odds": {
-            "Brantford Bulldogs": "-135",
-            "Oshawa Generals": "+109"
-        }
-    },
-    {
-        "date": "2026-02-18",
-        "home_team": "Sarnia Sting",
-        "away_team": "Guelph Storm",
-        "predicted_winner": "Guelph Storm",
-        "actual_winner": "Guelph Storm",
-        "home_score": 2,
-        "away_score": 3,
-        "odds": {
-            "Sarnia Sting": "+112",
-            "Guelph Storm": "-139"
-        }
-    },
-    {
         "date": "2026-02-19",
         "home_team": "Barrie Colts",
         "away_team": "Owen Sound Attack",
@@ -216,7 +190,7 @@
         "home_score": 0,
         "away_score": 1,
         "odds": {
-            "Soo Greyhounds": "-146",
+            "Soo Greyhounds": "-147",
             "Guelph Storm": "+118"
         }
     },
@@ -256,7 +230,7 @@
         "away_score": 3,
         "odds": {
             "Peterborough Petes": "+404",
-            "Brantford Bulldogs": "-586"
+            "Brantford Bulldogs": "-585"
         }
     },
     {
@@ -281,8 +255,8 @@
         "home_score": 5,
         "away_score": 8,
         "odds": {
-            "Saginaw Spirit": "-241",
-            "Guelph Storm": "+189"
+            "Saginaw Spirit": "-242",
+            "Guelph Storm": "+190"
         }
     },
     {
@@ -321,7 +295,7 @@
         "away_score": 3,
         "odds": {
             "Owen Sound Attack": "+165",
-            "Oshawa Generals": "-207"
+            "Oshawa Generals": "-208"
         }
     },
     {
@@ -438,7 +412,7 @@
         "away_score": 3,
         "odds": {
             "Guelph Storm": "+118",
-            "Niagara IceDogs": "-146"
+            "Niagara IceDogs": "-147"
         }
     },
     {
@@ -594,7 +568,7 @@
         "away_score": 1,
         "odds": {
             "Oshawa Generals": "-195",
-            "Guelph Storm": "+155"
+            "Guelph Storm": "+156"
         }
     },
     {
@@ -633,7 +607,7 @@
         "away_score": 6,
         "odds": {
             "Sarnia Sting": "+197",
-            "Kitchener Rangers": "-253"
+            "Kitchener Rangers": "-252"
         }
     },
     {
@@ -776,7 +750,7 @@
         "away_score": 2,
         "odds": {
             "Guelph Storm": "+118",
-            "Soo Greyhounds": "-146"
+            "Soo Greyhounds": "-147"
         }
     },
     {
@@ -971,7 +945,7 @@
         "away_score": 2,
         "odds": {
             "North Bay Battalion": "+232",
-            "Brantford Bulldogs": "-303"
+            "Brantford Bulldogs": "-302"
         }
     },
     {
@@ -1061,7 +1035,7 @@
         "home_score": 3,
         "away_score": 6,
         "odds": {
-            "Sarnia Sting": "+263",
+            "Sarnia Sting": "+262",
             "Windsor Spitfires": "-348"
         }
     },
@@ -1166,7 +1140,7 @@
         "away_score": 3,
         "odds": {
             "Soo Greyhounds": "+144",
-            "Brantford Bulldogs": "-180"
+            "Brantford Bulldogs": "-179"
         }
     },
     {
@@ -1347,7 +1321,7 @@
         "home_score": 6,
         "away_score": 5,
         "odds": {
-            "Brantford Bulldogs": "-303",
+            "Brantford Bulldogs": "-302",
             "North Bay Battalion": "+232"
         }
     },
@@ -1360,7 +1334,7 @@
         "home_score": 3,
         "away_score": 4,
         "odds": {
-            "Kitchener Rangers": "-253",
+            "Kitchener Rangers": "-252",
             "Sarnia Sting": "+197"
         }
     },
@@ -2023,7 +1997,7 @@
         "home_score": 8,
         "away_score": 1,
         "odds": {
-            "Brantford Bulldogs": "-303",
+            "Brantford Bulldogs": "-302",
             "North Bay Battalion": "+232"
         }
     },
@@ -2049,7 +2023,7 @@
         "home_score": 4,
         "away_score": 1,
         "odds": {
-            "Brantford Bulldogs": "-303",
+            "Brantford Bulldogs": "-302",
             "North Bay Battalion": "+232"
         }
     },
@@ -2102,7 +2076,7 @@
         "away_score": 3,
         "odds": {
             "North Bay Battalion": "+232",
-            "Brantford Bulldogs": "-303"
+            "Brantford Bulldogs": "-302"
         }
     },
     {
@@ -2180,7 +2154,7 @@
         "away_score": 5,
         "odds": {
             "North Bay Battalion": "+232",
-            "Brantford Bulldogs": "-303"
+            "Brantford Bulldogs": "-302"
         }
     },
     {
