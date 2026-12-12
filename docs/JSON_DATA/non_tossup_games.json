@@ -138,7 +138,7 @@
         "home_score": 5,
         "away_score": 1,
         "odds": {
-            "Kingston Frontenacs": "-342",
+            "Kingston Frontenacs": "-343",
             "North Bay Battalion": "+259"
         }
     },
@@ -165,7 +165,7 @@
         "away_score": 4,
         "odds": {
             "Kingston Frontenacs": "-202",
-            "Niagara IceDogs": "+160"
+            "Niagara IceDogs": "+161"
         }
     },
     {
@@ -255,8 +255,8 @@
         "home_score": 4,
         "away_score": 3,
         "odds": {
-            "Peterborough Petes": "+403",
-            "Brantford Bulldogs": "-585"
+            "Peterborough Petes": "+404",
+            "Brantford Bulldogs": "-586"
         }
     },
     {
@@ -268,7 +268,7 @@
         "home_score": 1,
         "away_score": 2,
         "odds": {
-            "Windsor Spitfires": "-209",
+            "Windsor Spitfires": "-208",
             "Flint Firebirds": "+165"
         }
     },
@@ -295,7 +295,7 @@
         "away_score": 7,
         "odds": {
             "Oshawa Generals": "+122",
-            "Kingston Frontenacs": "-151"
+            "Kingston Frontenacs": "-152"
         }
     },
     {
@@ -347,7 +347,7 @@
         "away_score": 3,
         "odds": {
             "North Bay Battalion": "+259",
-            "Kingston Frontenacs": "-342"
+            "Kingston Frontenacs": "-343"
         }
     },
     {
@@ -450,7 +450,7 @@
         "home_score": 3,
         "away_score": 6,
         "odds": {
-            "Soo Greyhounds": "+160",
+            "Soo Greyhounds": "+161",
             "Kingston Frontenacs": "-202"
         }
     },
@@ -580,7 +580,7 @@
         "home_score": 2,
         "away_score": 4,
         "odds": {
-            "Flint Firebirds": "-330",
+            "Flint Firebirds": "-331",
             "Peterborough Petes": "+251"
         }
     },
@@ -802,7 +802,7 @@
         "away_score": 2,
         "odds": {
             "Flint Firebirds": "+165",
-            "Windsor Spitfires": "-209"
+            "Windsor Spitfires": "-208"
         }
     },
     {
@@ -840,7 +840,7 @@
         "home_score": 6,
         "away_score": 4,
         "odds": {
-            "Brantford Bulldogs": "-179",
+            "Brantford Bulldogs": "-180",
             "Niagara IceDogs": "+144"
         }
     },
@@ -866,7 +866,7 @@
         "home_score": 3,
         "away_score": 2,
         "odds": {
-            "Kingston Frontenacs": "-151",
+            "Kingston Frontenacs": "-152",
             "Oshawa Generals": "+122"
         }
     },
@@ -957,7 +957,7 @@
         "home_score": 1,
         "away_score": 2,
         "odds": {
-            "Niagara IceDogs": "+160",
+            "Niagara IceDogs": "+161",
             "Kingston Frontenacs": "-202"
         }
     },
@@ -971,7 +971,7 @@
         "away_score": 2,
         "odds": {
             "North Bay Battalion": "+232",
-            "Brantford Bulldogs": "-302"
+            "Brantford Bulldogs": "-303"
         }
     },
     {
@@ -1166,7 +1166,7 @@
         "away_score": 3,
         "odds": {
             "Soo Greyhounds": "+144",
-            "Brantford Bulldogs": "-179"
+            "Brantford Bulldogs": "-180"
         }
     },
     {
@@ -1256,7 +1256,7 @@
         "home_score": 5,
         "away_score": 2,
         "odds": {
-            "Brantford Bulldogs": "-179",
+            "Brantford Bulldogs": "-180",
             "Niagara IceDogs": "+144"
         }
     },
@@ -1270,7 +1270,7 @@
         "away_score": 3,
         "odds": {
             "Owen Sound Attack": "+123",
-            "Flint Firebirds": "-152"
+            "Flint Firebirds": "-153"
         }
     },
     {
@@ -1283,7 +1283,7 @@
         "away_score": 2,
         "odds": {
             "Kingston Frontenacs": "-162",
-            "Barrie Colts": "+130"
+            "Barrie Colts": "+131"
         }
     },
     {
@@ -1347,7 +1347,7 @@
         "home_score": 6,
         "away_score": 5,
         "odds": {
-            "Brantford Bulldogs": "-302",
+            "Brantford Bulldogs": "-303",
             "North Bay Battalion": "+232"
         }
     },
@@ -1373,7 +1373,7 @@
         "home_score": 2,
         "away_score": 4,
         "odds": {
-            "Kingston Frontenacs": "-673",
+            "Kingston Frontenacs": "-674",
             "Peterborough Petes": "+450"
         }
     },
@@ -1451,7 +1451,7 @@
         "home_score": 5,
         "away_score": 4,
         "odds": {
-            "Flint Firebirds": "+178",
+            "Flint Firebirds": "+177",
             "London Knights": "-225"
         }
     },
@@ -1568,7 +1568,7 @@
         "home_score": 8,
         "away_score": 1,
         "odds": {
-            "Flint Firebirds": "-152",
+            "Flint Firebirds": "-153",
             "Owen Sound Attack": "+123"
         }
     },
@@ -1672,7 +1672,7 @@
         "home_score": 11,
         "away_score": 1,
         "odds": {
-            "Flint Firebirds": "-152",
+            "Flint Firebirds": "-153",
             "Owen Sound Attack": "+123"
         }
     },
@@ -1777,7 +1777,7 @@
         "away_score": 10,
         "odds": {
             "Owen Sound Attack": "+123",
-            "Flint Firebirds": "-152"
+            "Flint Firebirds": "-153"
         }
     },
     {
@@ -1881,7 +1881,7 @@
         "away_score": 6,
         "odds": {
             "Owen Sound Attack": "+123",
-            "Flint Firebirds": "-152"
+            "Flint Firebirds": "-153"
         }
     },
     {
@@ -2023,7 +2023,7 @@
         "home_score": 8,
         "away_score": 1,
         "odds": {
-            "Brantford Bulldogs": "-302",
+            "Brantford Bulldogs": "-303",
             "North Bay Battalion": "+232"
         }
     },
@@ -2049,7 +2049,7 @@
         "home_score": 4,
         "away_score": 1,
         "odds": {
-            "Brantford Bulldogs": "-302",
+            "Brantford Bulldogs": "-303",
             "North Bay Battalion": "+232"
         }
     },
@@ -2075,7 +2075,7 @@
         "home_score": 4,
         "away_score": 2,
         "odds": {
-            "Windsor Spitfires": "-209",
+            "Windsor Spitfires": "-208",
             "Flint Firebirds": "+165"
         }
     },
@@ -2102,7 +2102,7 @@
         "away_score": 3,
         "odds": {
             "North Bay Battalion": "+232",
-            "Brantford Bulldogs": "-302"
+            "Brantford Bulldogs": "-303"
         }
     },
     {
@@ -2114,7 +2114,7 @@
         "home_score": 6,
         "away_score": 5,
         "odds": {
-            "Windsor Spitfires": "-209",
+            "Windsor Spitfires": "-208",
             "Flint Firebirds": "+165"
         }
     },
@@ -2154,7 +2154,7 @@
         "away_score": 2,
         "odds": {
             "Flint Firebirds": "+165",
-            "Windsor Spitfires": "-209"
+            "Windsor Spitfires": "-208"
         }
     },
     {
@@ -2180,7 +2180,7 @@
         "away_score": 5,
         "odds": {
             "North Bay Battalion": "+232",
-            "Brantford Bulldogs": "-302"
+            "Brantford Bulldogs": "-303"
         }
     },
     {
@@ -2206,7 +2206,7 @@
         "away_score": 5,
         "odds": {
             "Flint Firebirds": "+165",
-            "Windsor Spitfires": "-209"
+            "Windsor Spitfires": "-208"
         }
     },
     {
