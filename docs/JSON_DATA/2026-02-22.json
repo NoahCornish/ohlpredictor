@@ -4,8 +4,8 @@
         "away_team": "Sudbury Wolves",
         "winner": "London Knights",
         "odds": {
-            "London Knights": "-205",
-            "Sudbury Wolves": "+163"
+            "London Knights": "-204",
+            "Sudbury Wolves": "+162"
         },
         "game_time": "2:00 pm"
     },
@@ -14,8 +14,8 @@
         "away_team": "Brantford Bulldogs",
         "winner": "Brantford Bulldogs",
         "odds": {
-            "Peterborough Petes": "+404",
-            "Brantford Bulldogs": "-585"
+            "Peterborough Petes": "+401",
+            "Brantford Bulldogs": "-581"
         },
         "game_time": "2:05 pm"
     },
@@ -24,7 +24,7 @@
         "away_team": "North Bay Battalion",
         "winner": "Ottawa 67's",
         "odds": {
-            "Ottawa 67's": "-116",
+            "Ottawa 67's": "-115",
             "North Bay Battalion": "-107"
         },
         "game_time": "3:00 pm"

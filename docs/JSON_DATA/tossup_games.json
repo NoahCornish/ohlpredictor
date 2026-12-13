@@ -8,8 +8,8 @@
         "home_score": 5,
         "away_score": 6,
         "odds": {
-            "Flint Firebirds": "-102",
-            "Sudbury Wolves": "-121"
+            "Flint Firebirds": "-101",
+            "Sudbury Wolves": "-122"
         }
     },
     {
@@ -21,7 +21,7 @@
         "home_score": 2,
         "away_score": 4,
         "odds": {
-            "Ottawa 67's": "-116",
+            "Ottawa 67's": "-115",
             "North Bay Battalion": "-107"
         }
     },
@@ -243,7 +243,7 @@
         "away_score": 2,
         "odds": {
             "Kitchener Rangers": "-122",
-            "Barrie Colts": "-102"
+            "Barrie Colts": "-101"
         }
     },
     {
@@ -256,7 +256,7 @@
         "away_score": 3,
         "odds": {
             "Kitchener Rangers": "-122",
-            "Barrie Colts": "-102"
+            "Barrie Colts": "-101"
         }
     },
     {
@@ -268,7 +268,7 @@
         "home_score": 3,
         "away_score": 4,
         "odds": {
-            "Barrie Colts": "-102",
+            "Barrie Colts": "-101",
             "Kitchener Rangers": "-122"
         }
     },
@@ -281,7 +281,7 @@
         "home_score": 2,
         "away_score": 4,
         "odds": {
-            "Barrie Colts": "-102",
+            "Barrie Colts": "-101",
             "Kitchener Rangers": "-122"
         }
     }

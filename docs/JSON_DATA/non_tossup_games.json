@@ -1,44 +1,5 @@
 [
     {
-        "date": "2026-02-19",
-        "home_team": "Barrie Colts",
-        "away_team": "Owen Sound Attack",
-        "predicted_winner": "Barrie Colts",
-        "actual_winner": "Barrie Colts",
-        "home_score": 4,
-        "away_score": 3,
-        "odds": {
-            "Barrie Colts": "-193",
-            "Owen Sound Attack": "+154"
-        }
-    },
-    {
-        "date": "2026-02-19",
-        "home_team": "Peterborough Petes",
-        "away_team": "North Bay Battalion",
-        "predicted_winner": "North Bay Battalion",
-        "actual_winner": "North Bay Battalion",
-        "home_score": 4,
-        "away_score": 5,
-        "odds": {
-            "Peterborough Petes": "+159",
-            "North Bay Battalion": "-200"
-        }
-    },
-    {
-        "date": "2026-02-19",
-        "home_team": "Saginaw Spirit",
-        "away_team": "Sudbury Wolves",
-        "predicted_winner": "Saginaw Spirit",
-        "actual_winner": "Saginaw Spirit",
-        "home_score": 2,
-        "away_score": 1,
-        "odds": {
-            "Saginaw Spirit": "-169",
-            "Sudbury Wolves": "+135"
-        }
-    },
-    {
         "date": "2026-02-20",
         "home_team": "Brampton Steelheads",
         "away_team": "Peterborough Petes",
@@ -47,8 +8,8 @@
         "home_score": 1,
         "away_score": 4,
         "odds": {
-            "Brampton Steelheads": "-625",
-            "Peterborough Petes": "+425"
+            "Brampton Steelheads": "-620",
+            "Peterborough Petes": "+422"
         }
     },
     {
@@ -164,7 +125,7 @@
         "home_score": 5,
         "away_score": 0,
         "odds": {
-            "Owen Sound Attack": "+210",
+            "Owen Sound Attack": "+209",
             "Brampton Steelheads": "-270"
         }
     },
@@ -177,8 +138,8 @@
         "home_score": 4,
         "away_score": 7,
         "odds": {
-            "Saginaw Spirit": "-307",
-            "Sarnia Sting": "+235"
+            "Saginaw Spirit": "-305",
+            "Sarnia Sting": "+234"
         }
     },
     {
@@ -190,7 +151,7 @@
         "home_score": 0,
         "away_score": 1,
         "odds": {
-            "Soo Greyhounds": "-146",
+            "Soo Greyhounds": "-147",
             "Guelph Storm": "+118"
         }
     },
@@ -216,8 +177,8 @@
         "home_score": 4,
         "away_score": 2,
         "odds": {
-            "London Knights": "-205",
-            "Sudbury Wolves": "+163"
+            "London Knights": "-204",
+            "Sudbury Wolves": "+162"
         }
     },
     {
@@ -229,8 +190,8 @@
         "home_score": 4,
         "away_score": 3,
         "odds": {
-            "Peterborough Petes": "+404",
-            "Brantford Bulldogs": "-585"
+            "Peterborough Petes": "+401",
+            "Brantford Bulldogs": "-581"
         }
     },
     {
@@ -295,7 +256,7 @@
         "away_score": 3,
         "odds": {
             "Owen Sound Attack": "+165",
-            "Oshawa Generals": "-208"
+            "Oshawa Generals": "-207"
         }
     },
     {
@@ -346,8 +307,8 @@
         "home_score": 4,
         "away_score": 3,
         "odds": {
-            "Windsor Spitfires": "-684",
-            "Peterborough Petes": "+455"
+            "Windsor Spitfires": "-678",
+            "Peterborough Petes": "+452"
         }
     },
     {
@@ -385,8 +346,8 @@
         "home_score": 1,
         "away_score": 2,
         "odds": {
-            "Sarnia Sting": "+181",
-            "Barrie Colts": "-229"
+            "Sarnia Sting": "+180",
+            "Barrie Colts": "-228"
         }
     },
     {
@@ -398,8 +359,8 @@
         "home_score": 3,
         "away_score": 6,
         "odds": {
-            "Sudbury Wolves": "-196",
-            "North Bay Battalion": "+156"
+            "Sudbury Wolves": "-197",
+            "North Bay Battalion": "+157"
         }
     },
     {
@@ -424,7 +385,7 @@
         "home_score": 3,
         "away_score": 6,
         "odds": {
-            "Soo Greyhounds": "+161",
+            "Soo Greyhounds": "+160",
             "Kingston Frontenacs": "-202"
         }
     },
@@ -476,8 +437,8 @@
         "home_score": 5,
         "away_score": 2,
         "odds": {
-            "Saginaw Spirit": "-592",
-            "Peterborough Petes": "+407"
+            "Saginaw Spirit": "-586",
+            "Peterborough Petes": "+404"
         }
     },
     {
@@ -554,8 +515,8 @@
         "home_score": 2,
         "away_score": 4,
         "odds": {
-            "Flint Firebirds": "-331",
-            "Peterborough Petes": "+251"
+            "Flint Firebirds": "-329",
+            "Peterborough Petes": "+250"
         }
     },
     {
@@ -658,8 +619,8 @@
         "home_score": 1,
         "away_score": 0,
         "odds": {
-            "Peterborough Petes": "+165",
-            "Ottawa 67's": "-208"
+            "Peterborough Petes": "+164",
+            "Ottawa 67's": "-207"
         }
     },
     {
@@ -671,7 +632,7 @@
         "home_score": 3,
         "away_score": 0,
         "odds": {
-            "Kitchener Rangers": "-151",
+            "Kitchener Rangers": "-150",
             "Soo Greyhounds": "+121"
         }
     },
@@ -697,8 +658,8 @@
         "home_score": 1,
         "away_score": 4,
         "odds": {
-            "Niagara IceDogs": "-338",
-            "Peterborough Petes": "+256"
+            "Niagara IceDogs": "-336",
+            "Peterborough Petes": "+254"
         }
     },
     {
@@ -750,7 +711,7 @@
         "away_score": 2,
         "odds": {
             "Guelph Storm": "+118",
-            "Soo Greyhounds": "-146"
+            "Soo Greyhounds": "-147"
         }
     },
     {
@@ -801,8 +762,8 @@
         "home_score": 5,
         "away_score": 2,
         "odds": {
-            "Barrie Colts": "-228",
-            "North Bay Battalion": "+180"
+            "Barrie Colts": "-227",
+            "North Bay Battalion": "+179"
         }
     },
     {
@@ -827,8 +788,8 @@
         "home_score": 3,
         "away_score": 1,
         "odds": {
-            "North Bay Battalion": "+156",
-            "Sudbury Wolves": "-196"
+            "North Bay Battalion": "+157",
+            "Sudbury Wolves": "-197"
         }
     },
     {
@@ -853,8 +814,8 @@
         "home_score": 6,
         "away_score": 3,
         "odds": {
-            "Ottawa 67's": "-208",
-            "Peterborough Petes": "+165"
+            "Ottawa 67's": "-207",
+            "Peterborough Petes": "+164"
         }
     },
     {
@@ -893,7 +854,7 @@
         "away_score": 1,
         "odds": {
             "Brampton Steelheads": "-270",
-            "Owen Sound Attack": "+210"
+            "Owen Sound Attack": "+209"
         }
     },
     {
@@ -918,7 +879,7 @@
         "home_score": 2,
         "away_score": 3,
         "odds": {
-            "Barrie Colts": "-219",
+            "Barrie Colts": "-218",
             "Ottawa 67's": "+173"
         }
     },
@@ -944,8 +905,8 @@
         "home_score": 3,
         "away_score": 2,
         "odds": {
-            "North Bay Battalion": "+232",
-            "Brantford Bulldogs": "-302"
+            "North Bay Battalion": "+231",
+            "Brantford Bulldogs": "-301"
         }
     },
     {
@@ -957,8 +918,8 @@
         "home_score": 2,
         "away_score": 3,
         "odds": {
-            "Peterborough Petes": "+335",
-            "Oshawa Generals": "-464"
+            "Peterborough Petes": "+333",
+            "Oshawa Generals": "-461"
         }
     },
     {
@@ -1009,7 +970,7 @@
         "home_score": 3,
         "away_score": 2,
         "odds": {
-            "Kitchener Rangers": "-213",
+            "Kitchener Rangers": "-212",
             "Owen Sound Attack": "+168"
         }
     },
@@ -1035,8 +996,8 @@
         "home_score": 3,
         "away_score": 6,
         "odds": {
-            "Sarnia Sting": "+263",
-            "Windsor Spitfires": "-348"
+            "Sarnia Sting": "+262",
+            "Windsor Spitfires": "-347"
         }
     },
     {
@@ -1088,7 +1049,7 @@
         "away_score": 2,
         "odds": {
             "Barrie Colts": "-128",
-            "Sudbury Wolves": "+104"
+            "Sudbury Wolves": "+103"
         }
     },
     {
@@ -1113,8 +1074,8 @@
         "home_score": 3,
         "away_score": 4,
         "odds": {
-            "North Bay Battalion": "-200",
-            "Peterborough Petes": "+159"
+            "North Bay Battalion": "-199",
+            "Peterborough Petes": "+158"
         }
     },
     {
@@ -1126,8 +1087,8 @@
         "home_score": 3,
         "away_score": 7,
         "odds": {
-            "Sarnia Sting": "+235",
-            "Saginaw Spirit": "-307"
+            "Sarnia Sting": "+234",
+            "Saginaw Spirit": "-305"
         }
     },
     {
@@ -1139,7 +1100,7 @@
         "home_score": 0,
         "away_score": 3,
         "odds": {
-            "Soo Greyhounds": "+144",
+            "Soo Greyhounds": "+143",
             "Brantford Bulldogs": "-179"
         }
     },
@@ -1165,7 +1126,7 @@
         "home_score": 6,
         "away_score": 3,
         "odds": {
-            "Brampton Steelheads": "-177",
+            "Brampton Steelheads": "-176",
             "Sudbury Wolves": "+141"
         }
     },
@@ -1256,7 +1217,7 @@
         "home_score": 4,
         "away_score": 2,
         "odds": {
-            "Kingston Frontenacs": "-162",
+            "Kingston Frontenacs": "-163",
             "Barrie Colts": "+131"
         }
     },
@@ -1308,8 +1269,8 @@
         "home_score": 5,
         "away_score": 4,
         "odds": {
-            "Peterborough Petes": "+314",
-            "Barrie Colts": "-429"
+            "Peterborough Petes": "+312",
+            "Barrie Colts": "-426"
         }
     },
     {
@@ -1321,8 +1282,8 @@
         "home_score": 6,
         "away_score": 5,
         "odds": {
-            "Brantford Bulldogs": "-302",
-            "North Bay Battalion": "+232"
+            "Brantford Bulldogs": "-301",
+            "North Bay Battalion": "+231"
         }
     },
     {
@@ -1347,8 +1308,8 @@
         "home_score": 2,
         "away_score": 4,
         "odds": {
-            "Kingston Frontenacs": "-674",
-            "Peterborough Petes": "+450"
+            "Kingston Frontenacs": "-669",
+            "Peterborough Petes": "+447"
         }
     },
     {
@@ -1374,7 +1335,7 @@
         "away_score": 2,
         "odds": {
             "Sudbury Wolves": "+141",
-            "Brampton Steelheads": "-177"
+            "Brampton Steelheads": "-176"
         }
     },
     {
@@ -1439,7 +1400,7 @@
         "away_score": 7,
         "odds": {
             "Owen Sound Attack": "+168",
-            "Kitchener Rangers": "-213"
+            "Kitchener Rangers": "-212"
         }
     },
     {
@@ -1451,8 +1412,8 @@
         "home_score": 3,
         "away_score": 4,
         "odds": {
-            "Saginaw Spirit": "-307",
-            "Sarnia Sting": "+235"
+            "Saginaw Spirit": "-305",
+            "Sarnia Sting": "+234"
         }
     },
     {
@@ -1490,8 +1451,8 @@
         "home_score": 4,
         "away_score": 2,
         "odds": {
-            "North Bay Battalion": "+156",
-            "Sudbury Wolves": "-196"
+            "North Bay Battalion": "+157",
+            "Sudbury Wolves": "-197"
         }
     },
     {
@@ -1516,8 +1477,8 @@
         "home_score": 3,
         "away_score": 7,
         "odds": {
-            "Oshawa Generals": "-464",
-            "Peterborough Petes": "+335"
+            "Oshawa Generals": "-461",
+            "Peterborough Petes": "+333"
         }
     },
     {
@@ -1555,8 +1516,8 @@
         "home_score": 0,
         "away_score": 1,
         "odds": {
-            "Peterborough Petes": "+159",
-            "North Bay Battalion": "-200"
+            "Peterborough Petes": "+158",
+            "North Bay Battalion": "-199"
         }
     },
     {
@@ -1633,8 +1594,8 @@
         "home_score": 4,
         "away_score": 3,
         "odds": {
-            "Peterborough Petes": "+159",
-            "North Bay Battalion": "-200"
+            "Peterborough Petes": "+158",
+            "North Bay Battalion": "-199"
         }
     },
     {
@@ -1685,8 +1646,8 @@
         "home_score": 1,
         "away_score": 2,
         "odds": {
-            "North Bay Battalion": "-200",
-            "Peterborough Petes": "+159"
+            "North Bay Battalion": "-199",
+            "Peterborough Petes": "+158"
         }
     },
     {
@@ -1789,8 +1750,8 @@
         "home_score": 4,
         "away_score": 0,
         "odds": {
-            "North Bay Battalion": "-200",
-            "Peterborough Petes": "+159"
+            "North Bay Battalion": "-199",
+            "Peterborough Petes": "+158"
         }
     },
     {
@@ -1919,8 +1880,8 @@
         "home_score": 1,
         "away_score": 3,
         "odds": {
-            "Peterborough Petes": "+159",
-            "North Bay Battalion": "-200"
+            "Peterborough Petes": "+158",
+            "North Bay Battalion": "-199"
         }
     },
     {
@@ -1971,8 +1932,8 @@
         "home_score": 5,
         "away_score": 4,
         "odds": {
-            "North Bay Battalion": "-200",
-            "Peterborough Petes": "+159"
+            "North Bay Battalion": "-199",
+            "Peterborough Petes": "+158"
         }
     },
     {
@@ -1997,8 +1958,8 @@
         "home_score": 8,
         "away_score": 1,
         "odds": {
-            "Brantford Bulldogs": "-302",
-            "North Bay Battalion": "+232"
+            "Brantford Bulldogs": "-301",
+            "North Bay Battalion": "+231"
         }
     },
     {
@@ -2010,7 +1971,7 @@
         "home_score": 4,
         "away_score": 2,
         "odds": {
-            "Barrie Colts": "-219",
+            "Barrie Colts": "-218",
             "Ottawa 67's": "+173"
         }
     },
@@ -2023,8 +1984,8 @@
         "home_score": 4,
         "away_score": 1,
         "odds": {
-            "Brantford Bulldogs": "-302",
-            "North Bay Battalion": "+232"
+            "Brantford Bulldogs": "-301",
+            "North Bay Battalion": "+231"
         }
     },
     {
@@ -2036,7 +1997,7 @@
         "home_score": 3,
         "away_score": 1,
         "odds": {
-            "Kitchener Rangers": "-151",
+            "Kitchener Rangers": "-150",
             "Soo Greyhounds": "+121"
         }
     },
@@ -2062,7 +2023,7 @@
         "home_score": 5,
         "away_score": 3,
         "odds": {
-            "Barrie Colts": "-219",
+            "Barrie Colts": "-218",
             "Ottawa 67's": "+173"
         }
     },
@@ -2075,8 +2036,8 @@
         "home_score": 2,
         "away_score": 3,
         "odds": {
-            "North Bay Battalion": "+232",
-            "Brantford Bulldogs": "-302"
+            "North Bay Battalion": "+231",
+            "Brantford Bulldogs": "-301"
         }
     },
     {
@@ -2101,7 +2062,7 @@
         "home_score": 8,
         "away_score": 5,
         "odds": {
-            "Kitchener Rangers": "-151",
+            "Kitchener Rangers": "-150",
             "Soo Greyhounds": "+121"
         }
     },
@@ -2115,7 +2076,7 @@
         "away_score": 2,
         "odds": {
             "Ottawa 67's": "+173",
-            "Barrie Colts": "-219"
+            "Barrie Colts": "-218"
         }
     },
     {
@@ -2141,7 +2102,7 @@
         "away_score": 4,
         "odds": {
             "Soo Greyhounds": "+121",
-            "Kitchener Rangers": "-151"
+            "Kitchener Rangers": "-150"
         }
     },
     {
@@ -2153,8 +2114,8 @@
         "home_score": 3,
         "away_score": 5,
         "odds": {
-            "North Bay Battalion": "+232",
-            "Brantford Bulldogs": "-302"
+            "North Bay Battalion": "+231",
+            "Brantford Bulldogs": "-301"
         }
     },
     {
@@ -2167,7 +2128,7 @@
         "away_score": 3,
         "odds": {
             "Ottawa 67's": "+173",
-            "Barrie Colts": "-219"
+            "Barrie Colts": "-218"
         }
     },
     {
@@ -2193,7 +2154,7 @@
         "away_score": 2,
         "odds": {
             "Soo Greyhounds": "+121",
-            "Kitchener Rangers": "-151"
+            "Kitchener Rangers": "-150"
         }
     },
     {
@@ -2205,7 +2166,7 @@
         "home_score": 5,
         "away_score": 1,
         "odds": {
-            "Kitchener Rangers": "-151",
+            "Kitchener Rangers": "-150",
             "Soo Greyhounds": "+121"
         }
     },
@@ -2218,7 +2179,7 @@
         "home_score": 4,
         "away_score": 1,
         "odds": {
-            "Barrie Colts": "-219",
+            "Barrie Colts": "-218",
             "Ottawa 67's": "+173"
         }
     },
