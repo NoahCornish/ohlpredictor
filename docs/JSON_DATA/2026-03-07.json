@@ -5,7 +5,7 @@
         "winner": "Brampton Steelheads",
         "odds": {
             "Ottawa 67's": "+235",
-            "Brampton Steelheads": "-306"
+            "Brampton Steelheads": "-307"
         },
         "game_time": "3:00 pm"
     },
@@ -15,7 +15,7 @@
         "winner": "Soo Greyhounds",
         "odds": {
             "Guelph Storm": "+118",
-            "Soo Greyhounds": "-147"
+            "Soo Greyhounds": "-146"
         },
         "game_time": "4:07 pm"
     },
@@ -34,7 +34,7 @@
         "away_team": "Windsor Spitfires",
         "winner": "Windsor Spitfires",
         "odds": {
-            "Flint Firebirds": "+165",
+            "Flint Firebirds": "+166",
             "Windsor Spitfires": "-209"
         },
         "game_time": "7:00 pm"
@@ -44,8 +44,8 @@
         "away_team": "Sarnia Sting",
         "winner": "Owen Sound Attack",
         "odds": {
-            "Owen Sound Attack": "-131",
-            "Sarnia Sting": "+106"
+            "Owen Sound Attack": "-130",
+            "Sarnia Sting": "+105"
         },
         "game_time": "7:00 pm"
     },
