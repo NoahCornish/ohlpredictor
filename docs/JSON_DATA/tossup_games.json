@@ -74,7 +74,7 @@
         "away_score": 4,
         "odds": {
             "Flint Firebirds": "-109",
-            "Soo Greyhounds": "-113"
+            "Soo Greyhounds": "-114"
         }
     },
     {
@@ -126,7 +126,7 @@
         "away_score": 2,
         "odds": {
             "Flint Firebirds": "-109",
-            "Soo Greyhounds": "-113"
+            "Soo Greyhounds": "-114"
         }
     },
     {
@@ -230,7 +230,7 @@
         "away_score": 2,
         "odds": {
             "Kitchener Rangers": "-122",
-            "Barrie Colts": "-101"
+            "Barrie Colts": "-102"
         }
     },
     {
@@ -243,7 +243,7 @@
         "away_score": 3,
         "odds": {
             "Kitchener Rangers": "-122",
-            "Barrie Colts": "-101"
+            "Barrie Colts": "-102"
         }
     },
     {
@@ -255,7 +255,7 @@
         "home_score": 3,
         "away_score": 4,
         "odds": {
-            "Barrie Colts": "-101",
+            "Barrie Colts": "-102",
             "Kitchener Rangers": "-122"
         }
     },
@@ -268,7 +268,7 @@
         "home_score": 2,
         "away_score": 4,
         "odds": {
-            "Barrie Colts": "-101",
+            "Barrie Colts": "-102",
             "Kitchener Rangers": "-122"
         }
     }
