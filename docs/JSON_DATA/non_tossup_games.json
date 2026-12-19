@@ -1,31 +1,5 @@
 [
     {
-        "date": "2026-02-25",
-        "home_team": "Guelph Storm",
-        "away_team": "Kitchener Rangers",
-        "predicted_winner": "Kitchener Rangers",
-        "actual_winner": "Kitchener Rangers",
-        "home_score": 4,
-        "away_score": 5,
-        "odds": {
-            "Guelph Storm": "+159",
-            "Kitchener Rangers": "-200"
-        }
-    },
-    {
-        "date": "2026-02-25",
-        "home_team": "Owen Sound Attack",
-        "away_team": "Oshawa Generals",
-        "predicted_winner": "Oshawa Generals",
-        "actual_winner": "Oshawa Generals",
-        "home_score": 2,
-        "away_score": 3,
-        "odds": {
-            "Owen Sound Attack": "+164",
-            "Oshawa Generals": "-207"
-        }
-    },
-    {
         "date": "2026-02-26",
         "home_team": "Niagara IceDogs",
         "away_team": "Erie Otters",
@@ -295,7 +269,7 @@
         "away_score": 1,
         "odds": {
             "Oshawa Generals": "-195",
-            "Guelph Storm": "+156"
+            "Guelph Storm": "+155"
         }
     },
     {
@@ -321,7 +295,7 @@
         "away_score": 2,
         "odds": {
             "London Knights": "-296",
-            "Guelph Storm": "+228"
+            "Guelph Storm": "+227"
         }
     },
     {
@@ -516,7 +490,7 @@
         "away_score": 4,
         "odds": {
             "Owen Sound Attack": "-130",
-            "Sarnia Sting": "+105"
+            "Sarnia Sting": "+106"
         }
     },
     {
@@ -541,7 +515,7 @@
         "home_score": 6,
         "away_score": 4,
         "odds": {
-            "Brantford Bulldogs": "-180",
+            "Brantford Bulldogs": "-179",
             "Niagara IceDogs": "+144"
         }
     },
@@ -685,7 +659,7 @@
         "away_score": 3,
         "odds": {
             "Peterborough Petes": "+333",
-            "Oshawa Generals": "-461"
+            "Oshawa Generals": "-460"
         }
     },
     {
@@ -750,7 +724,7 @@
         "away_score": 3,
         "odds": {
             "London Knights": "-296",
-            "Guelph Storm": "+228"
+            "Guelph Storm": "+227"
         }
     },
     {
@@ -944,7 +918,7 @@
         "home_score": 2,
         "away_score": 6,
         "odds": {
-            "Guelph Storm": "+228",
+            "Guelph Storm": "+227",
             "London Knights": "-296"
         }
     },
@@ -957,7 +931,7 @@
         "home_score": 5,
         "away_score": 2,
         "odds": {
-            "Brantford Bulldogs": "-180",
+            "Brantford Bulldogs": "-179",
             "Niagara IceDogs": "+144"
         }
     },
@@ -996,7 +970,7 @@
         "home_score": 4,
         "away_score": 3,
         "odds": {
-            "Saginaw Spirit": "-180",
+            "Saginaw Spirit": "-181",
             "Soo Greyhounds": "+144"
         }
     },
@@ -1023,7 +997,7 @@
         "away_score": 0,
         "odds": {
             "North Bay Battalion": "+244",
-            "Brampton Steelheads": "-319"
+            "Brampton Steelheads": "-320"
         }
     },
     {
@@ -1114,7 +1088,7 @@
         "away_score": 1,
         "odds": {
             "Soo Greyhounds": "+144",
-            "Saginaw Spirit": "-180"
+            "Saginaw Spirit": "-181"
         }
     },
     {
@@ -1243,7 +1217,7 @@
         "home_score": 3,
         "away_score": 7,
         "odds": {
-            "Oshawa Generals": "-461",
+            "Oshawa Generals": "-460",
             "Peterborough Petes": "+333"
         }
     },
@@ -1296,7 +1270,7 @@
         "away_score": 0,
         "odds": {
             "Windsor Spitfires": "-274",
-            "Guelph Storm": "+213"
+            "Guelph Storm": "+212"
         }
     },
     {
@@ -1335,7 +1309,7 @@
         "away_score": 4,
         "odds": {
             "Kitchener Rangers": "+108",
-            "Saginaw Spirit": "-133"
+            "Saginaw Spirit": "-134"
         }
     },
     {
@@ -1387,7 +1361,7 @@
         "away_score": 1,
         "odds": {
             "Windsor Spitfires": "-274",
-            "Guelph Storm": "+213"
+            "Guelph Storm": "+212"
         }
     },
     {
@@ -1465,7 +1439,7 @@
         "away_score": 0,
         "odds": {
             "Kitchener Rangers": "+108",
-            "Saginaw Spirit": "-133"
+            "Saginaw Spirit": "-134"
         }
     },
     {
@@ -1490,7 +1464,7 @@
         "home_score": 1,
         "away_score": 2,
         "odds": {
-            "Guelph Storm": "+213",
+            "Guelph Storm": "+212",
             "Windsor Spitfires": "-274"
         }
     },
@@ -1555,7 +1529,7 @@
         "home_score": 3,
         "away_score": 4,
         "odds": {
-            "Saginaw Spirit": "-133",
+            "Saginaw Spirit": "-134",
             "Kitchener Rangers": "+108"
         }
     },
@@ -1659,7 +1633,7 @@
         "home_score": 1,
         "away_score": 5,
         "odds": {
-            "Saginaw Spirit": "-133",
+            "Saginaw Spirit": "-134",
             "Kitchener Rangers": "+108"
         }
     },
@@ -1672,7 +1646,7 @@
         "home_score": 3,
         "away_score": 11,
         "odds": {
-            "Guelph Storm": "+213",
+            "Guelph Storm": "+212",
             "Windsor Spitfires": "-274"
         }
     },
