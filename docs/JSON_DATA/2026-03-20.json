@@ -14,7 +14,7 @@
         "away_team": "Sarnia Sting",
         "winner": "Kitchener Rangers",
         "odds": {
-            "Kitchener Rangers": "-251",
+            "Kitchener Rangers": "-250",
             "Sarnia Sting": "+196"
         },
         "game_time": "7:00 pm"
@@ -34,8 +34,8 @@
         "away_team": "Peterborough Petes",
         "winner": "Kingston Frontenacs",
         "odds": {
-            "Kingston Frontenacs": "-670",
-            "Peterborough Petes": "+448"
+            "Kingston Frontenacs": "-667",
+            "Peterborough Petes": "+446"
         },
         "game_time": "7:05 pm"
     },
@@ -74,7 +74,7 @@
         "away_team": "Saginaw Spirit",
         "winner": "Saginaw Spirit",
         "odds": {
-            "Soo Greyhounds": "+144",
+            "Soo Greyhounds": "+145",
             "Saginaw Spirit": "-181"
         },
         "game_time": "7:07 pm"
