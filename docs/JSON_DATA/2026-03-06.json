@@ -14,8 +14,8 @@
         "away_team": "Soo Greyhounds",
         "winner": "Kitchener Rangers",
         "odds": {
-            "Kitchener Rangers": "-150",
-            "Soo Greyhounds": "+121"
+            "Kitchener Rangers": "-149",
+            "Soo Greyhounds": "+120"
         },
         "game_time": "7:00 pm"
     },
@@ -34,8 +34,8 @@
         "away_team": "Peterborough Petes",
         "winner": "Niagara IceDogs",
         "odds": {
-            "Niagara IceDogs": "-331",
-            "Peterborough Petes": "+251"
+            "Niagara IceDogs": "-332",
+            "Peterborough Petes": "+252"
         },
         "game_time": "7:00 pm"
     },
@@ -74,7 +74,7 @@
         "away_team": "Owen Sound Attack",
         "winner": "Guelph Storm",
         "odds": {
-            "Guelph Storm": "-118",
+            "Guelph Storm": "-119",
             "Owen Sound Attack": "-104"
         },
         "game_time": "7:07 pm"
