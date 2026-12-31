@@ -15,7 +15,7 @@
         "winner": "Barrie Colts",
         "odds": {
             "Niagara IceDogs": "+111",
-            "Barrie Colts": "-138"
+            "Barrie Colts": "-137"
         },
         "game_time": "7:00 pm"
     },
@@ -24,8 +24,8 @@
         "away_team": "Peterborough Petes",
         "winner": "North Bay Battalion",
         "odds": {
-            "North Bay Battalion": "-196",
-            "Peterborough Petes": "+156"
+            "North Bay Battalion": "-197",
+            "Peterborough Petes": "+157"
         },
         "game_time": "7:00 pm"
     },
@@ -44,7 +44,7 @@
         "away_team": "Ottawa 67's",
         "winner": "Kingston Frontenacs",
         "odds": {
-            "Kingston Frontenacs": "-327",
+            "Kingston Frontenacs": "-328",
             "Ottawa 67's": "+249"
         },
         "game_time": "7:05 pm"
@@ -64,8 +64,8 @@
         "away_team": "London Knights",
         "winner": "London Knights",
         "odds": {
-            "Soo Greyhounds": "+173",
-            "London Knights": "-219"
+            "Soo Greyhounds": "+174",
+            "London Knights": "-220"
         },
         "game_time": "7:07 pm"
     }
