@@ -24,8 +24,8 @@
         "away_team": "Peterborough Petes",
         "winner": "North Bay Battalion",
         "odds": {
-            "North Bay Battalion": "-197",
-            "Peterborough Petes": "+157"
+            "North Bay Battalion": "-196",
+            "Peterborough Petes": "+156"
         },
         "game_time": "2:00 pm"
     },
@@ -34,8 +34,8 @@
         "away_team": "Saginaw Spirit",
         "winner": "Saginaw Spirit",
         "odds": {
-            "Sarnia Sting": "+233",
-            "Saginaw Spirit": "-304"
+            "Sarnia Sting": "+232",
+            "Saginaw Spirit": "-303"
         },
         "game_time": "2:05 pm"
     },
@@ -75,7 +75,7 @@
         "winner": "Kitchener Rangers",
         "odds": {
             "Guelph Storm": "+157",
-            "Kitchener Rangers": "-198"
+            "Kitchener Rangers": "-197"
         },
         "game_time": "7:07 pm"
     }
