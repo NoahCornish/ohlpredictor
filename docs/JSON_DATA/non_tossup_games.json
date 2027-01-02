@@ -34,8 +34,8 @@
         "home_score": 1,
         "away_score": 4,
         "odds": {
-            "Niagara IceDogs": "-331",
-            "Peterborough Petes": "+252"
+            "Niagara IceDogs": "-330",
+            "Peterborough Petes": "+250"
         }
     },
     {
@@ -190,8 +190,8 @@
         "home_score": 6,
         "away_score": 3,
         "odds": {
-            "Ottawa 67's": "-205",
-            "Peterborough Petes": "+163"
+            "Ottawa 67's": "-204",
+            "Peterborough Petes": "+162"
         }
     },
     {
@@ -294,8 +294,8 @@
         "home_score": 2,
         "away_score": 3,
         "odds": {
-            "Peterborough Petes": "+329",
-            "Oshawa Generals": "-454"
+            "Peterborough Petes": "+327",
+            "Oshawa Generals": "-452"
         }
     },
     {
@@ -450,7 +450,7 @@
         "home_score": 3,
         "away_score": 4,
         "odds": {
-            "North Bay Battalion": "-197",
+            "North Bay Battalion": "-196",
             "Peterborough Petes": "+156"
         }
     },
@@ -645,8 +645,8 @@
         "home_score": 5,
         "away_score": 4,
         "odds": {
-            "Peterborough Petes": "+308",
-            "Barrie Colts": "-420"
+            "Peterborough Petes": "+307",
+            "Barrie Colts": "-418"
         }
     },
     {
@@ -684,8 +684,8 @@
         "home_score": 2,
         "away_score": 4,
         "odds": {
-            "Kingston Frontenacs": "-662",
-            "Peterborough Petes": "+444"
+            "Kingston Frontenacs": "-657",
+            "Peterborough Petes": "+442"
         }
     },
     {
@@ -853,8 +853,8 @@
         "home_score": 3,
         "away_score": 7,
         "odds": {
-            "Oshawa Generals": "-454",
-            "Peterborough Petes": "+329"
+            "Oshawa Generals": "-452",
+            "Peterborough Petes": "+327"
         }
     },
     {
@@ -893,7 +893,7 @@
         "away_score": 1,
         "odds": {
             "Peterborough Petes": "+156",
-            "North Bay Battalion": "-197"
+            "North Bay Battalion": "-196"
         }
     },
     {
@@ -971,7 +971,7 @@
         "away_score": 3,
         "odds": {
             "Peterborough Petes": "+156",
-            "North Bay Battalion": "-197"
+            "North Bay Battalion": "-196"
         }
     },
     {
@@ -1022,7 +1022,7 @@
         "home_score": 1,
         "away_score": 2,
         "odds": {
-            "North Bay Battalion": "-197",
+            "North Bay Battalion": "-196",
             "Peterborough Petes": "+156"
         }
     },
@@ -1126,7 +1126,7 @@
         "home_score": 4,
         "away_score": 0,
         "odds": {
-            "North Bay Battalion": "-197",
+            "North Bay Battalion": "-196",
             "Peterborough Petes": "+156"
         }
     },
@@ -1257,7 +1257,7 @@
         "away_score": 3,
         "odds": {
             "Peterborough Petes": "+156",
-            "North Bay Battalion": "-197"
+            "North Bay Battalion": "-196"
         }
     },
     {
@@ -1308,7 +1308,7 @@
         "home_score": 5,
         "away_score": 4,
         "odds": {
-            "North Bay Battalion": "-197",
+            "North Bay Battalion": "-196",
             "Peterborough Petes": "+156"
         }
     },
